@@ -1,0 +1,9 @@
+# 构建/操作备份，不进仓库
+_backup_*/
+*.bak
+*.before-*
+
+# 临时产物
+tmp/
+_build_full/
+*.log
