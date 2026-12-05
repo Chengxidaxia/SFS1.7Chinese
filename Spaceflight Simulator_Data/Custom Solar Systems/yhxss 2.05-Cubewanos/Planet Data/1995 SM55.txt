@@ -1,0 +1,132 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 4350,
+    "radiusDifficultyScale": {},
+    "gravity": 0.038,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 1000.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.7,
+      "g": 0.67,
+      "b": 0.66,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "1995 SM55",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Soft_Rocks",
+      "surfaceTextureSize_A": {
+        "x": 10.0,
+        "y": 4.0
+      },
+      "surfaceTexture_B": "Soft_Rocks",
+      "surfaceTextureSize_B": {
+        "x": 50.0,
+        "y": 15.0
+      },
+      "terrainTexture_C": "Ice",
+      "terrainTextureSize_C": {
+        "x": 200.0,
+        "y": 100.0
+      },
+      "surfaceLayerSize": 200.0,
+      "minFade": 0.0,
+      "maxFade": 0.6,
+      "shadowIntensity": 4.0,
+      "shadowHeight": 5.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( SM55.txt, 27331.85608623120, 800)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 27331.85608623120, 800)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 9110.618695410400, 35)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 3036.872898470133, 13)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 1822.123739082080, 7, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 1366.592804311560, 5)",
+        "OUTPUT = AddHeightMap( Perlin, 1708.241005389450, 6)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( SM55.txt, 54663.71217246240, 1600)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 54663.71217246240, 1600)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 9110.618695410400, 35)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 3036.872898470133, 13)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 1822.123739082080, 7, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 1366.592804311560, 5)",
+        "OUTPUT = AddHeightMap( Perlin, 1708.241005389450, 6)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( SM55.txt, 546637.1217246240, 16000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 546637.1217246240, 16000)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 91106.18695410400, 350)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 30368.72898470133, 130)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 3036.872898470133, 13)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 18221.23739082080, 70)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 1822.123739082080, 7, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 1366.592804311560, 5)",
+        "OUTPUT = AddHeightMap( Perlin, 1708.241005389450, 6)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Round",
+      "rockDensity": 0.5,
+      "minSize": 0.3,
+      "maxSize": 1.0,
+      "powerCurve": 5.0,
+      "maxAngle": 10.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.45,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 4000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.45,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Sun",
+    "semiMajorAxis": 314758400000.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.1094,
+    "argumentOfPeriapsis": 69.18,
+    "direction": 1,
+    "multiplierSOI": 1.5,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

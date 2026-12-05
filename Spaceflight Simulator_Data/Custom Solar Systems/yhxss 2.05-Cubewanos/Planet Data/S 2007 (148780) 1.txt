@@ -1,0 +1,129 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 4750,
+    "radiusDifficultyScale": {},
+    "gravity": 0.0079,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 800.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.1,
+      "g": 0.089,
+      "b": 0.076,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "S 2007 (148780) 1",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Soft_Rocks",
+      "surfaceTextureSize_A": {
+        "x": 15.0,
+        "y": 5.0
+      },
+      "surfaceTexture_B": "Hard_Rocks",
+      "surfaceTextureSize_B": {
+        "x": -35.0,
+        "y": -15.0
+      },
+      "terrainTexture_C": "Hard_Rocks",
+      "terrainTextureSize_C": {
+        "x": -70.0,
+        "y": -30.0
+      },
+      "surfaceLayerSize": 100.0,
+      "minFade": 0.0,
+      "maxFade": 0.9,
+      "shadowIntensity": 4.0,
+      "shadowHeight": 5.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( AltjiraII.txt, 29845.13020910303, 1260)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 29845.13020910303, 1260)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG1.png, 2984.513020910303, 20)",
+        "OUTPUT = AddHeightMap( Craters, 2487.094184091919, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1193.805208364121, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 994.8376736367678, 6)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( AltjiraII.txt, 59690.26041820607, 2520)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 59690.26041820607, 2520)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG1.png, 2984.513020910303, 20)",
+        "OUTPUT = AddHeightMap( Craters, 2487.094184091919, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1193.805208364121, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 994.8376736367678, 6)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( AltjiraII.txt, 596902.6041820607, 2520)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 596902.6041820607, 2520)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG1.png, 29845.13020910303, 200)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG1.png, 2984.513020910303, 20)",
+        "OUTPUT = AddHeightMap( Craters, 24870.94184091919, 200)",
+        "OUTPUT = AddHeightMap( Craters, 2487.094184091919, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1193.805208364121, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 994.8376736367678, 6)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.7,
+      "minSize": 0.1,
+      "maxSize": 1.0,
+      "powerCurve": 3.0,
+      "maxAngle": 45.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.45,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 2000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.3,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Altjira System",
+    "semiMajorAxis": 497278.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.3511,
+    "argumentOfPeriapsis": 191.69,
+    "direction": 1,
+    "multiplierSOI": 1.0,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

@@ -1,0 +1,675 @@
+原作者:城西大侠
+Q群:1132931066
+
+[改编:无]
+
+
+
+Help=<i><color\=#00FF00>\u6c49\u5316\u5305\u0031\u002E\u0036\u002E\u0030\u0030\u002E</color><color\=#FFFF00>\u0062\u0079</color><color\=#0000FF>\u57ce\u897f\u5927\u4fa0</color></i>
+[UI]
+What objects would you like to clear?=欲清何物？
+All Unnamed Debris=<color\=#00FFFF>无名残骸</color>
+All Debris=<color\=#00FF00>诸般残骸</color>
+All Unnamed Rockets=<color\=#FF0000>无名机件</color>
+Everything=<color\=#FF0000>万物</color>
+Are you sure you want to delete EVERYTHING in your world? This includes all named rockets and debris.=诚欲尽删<color\=#FF0000>世间万物</color>乎？含已名之机件与残骸也。
+Readouts=文牍
+Custom Outlines=<color\=#00FFFF>自定轮廓</color>
+Thrust Forces=<color\=#00FFFF>推力之势</color>
+Water Forces=<color\=#00FFFF>水浮之力</color>
+Retrograde=逆驰
+Longitude:=经度
+Celestial Body:=天体
+Adapting=机件自适
+Snapping=机件对齐
+Auto Orbit=自入轨(Beta)
+MechJeb=MechJeb(Beta)
+Cannot plant flag here=此地不可立旗
+Remove flag?=拔旗否？
+Flag=旌旗
+World Clock=寰宇时计
+Remove=删
+Cannot plant flag near another one=立旗不可近他旗
+OnLoad called=\n
+Saving called=\n
+No capsule nearby!=近处无载人舱！
+End EVA=止出舱
+Plant Flag=立旗
+Start EVA=启出舱
+Select a capsule first! (click one with RMB)=请先择载人舱！(以右键击之)
+Astronaut Manager=司航官
+Space Center=天舟司
+Challenges:=试炼
+Reload Images=重载图卷(Mods\ImageCoverMod\Images\)
+No Any Image Available=无图可用
+Image Cover Mod=图帙模组
+Higher Physics Timewarps=上乘物理时曲
+Allow Time Slowdown=允时缓
+Always Show World Clock=常显寰宇时计
+Show World Time in Clock=于钟显世时
+Show Clock While Timewarping=时曲之际显钟
+Show Build Settings=显营造设制
+Window Scale=牖幅
+Burn Intensity=灼痕%
+Burn Angle=灼痕角
+Magnet force=磁力
+Force Line Scale=磁力线规
+Range Circle Detail=范围圆边数
+Inactive Color=未动之色
+Negative Color=禁色
+Solid fuel:=固火
+Cannot deploy parachute above 2500m=高于二千五百丈不可展伞
+Out of Solid fuel=固火竭
+Positive Color=可用之色
+Docking Ports=对接之口
+Functions=函
+Info Overload Settings=文牍覆写设制
+Approach lines=相遇之轨
+Booster: Off=固推:闭
+Booster: On=固推:启
+Solid fuel boosters cannot be turned off once ignited=固火助推，既燃不可止
+Angle Offset=<color\=#00FFFF>角度设制</color>
+Smart SAS=<color\=#00FFFF>灵慧 SAS</color>
+Timewarp Span:=<color\=#00FFFF>时曲之幅</color>
+World Time:=<color\=#00FFFF>寰宇之时</color>
+Show tips:=显要诀
+Preferred node:=首善之节
+Nb. max turns:=演算之数
+Target altitude:=<color\=#0FF000>轨之高</color>
+Transfer mode:=<color\=#FE9900>转换之式</color>
+Show transfer:=<color\=#00FFFF>显转换之牖</color>
+Your rocket has no RCS thrusters=汝箭无RCS推器
+ANAIS Panel=<color\=#00FFFF>ANAIS 册</color>
+Total ∆V=总 ΔV
+Mod Installer=模组载器
+Create New World=开创新世
+Rename=更名
+Play=启程
+Exit=退
+Settings=设制<size\=15><color\=#FFEA00>汉化交流群1132931066</color></size>
+Main Menu=主帏
+Discord=Discord
+Reddit=Reddit
+Credits=制册
+Youtube=Youtube
+Mod Loader=模组载册
+Close=阖
+Save/Load=存/载
+Select all=全选
+Copy/Paste=誊/贴
+Delete=删
+Mode:=式：
+Difficulty:=难：
+Create World=创世
+Challenge=试炼
+普通=<color\=#00FF00>常</color>
+Cancel=罢
+困难=<color\=#FF0000>艰</color>
+World Name:=世之名：
+沙盒=<color\=#00FF00>沙盘</color>
+真实=<color\=#007FFF>实</color>
+Resume Game=续戏
+Hello World=幸会，世间
+Challenges=试炼
+Loading<color\=#00000000>...</color>=载中<color\=#00000000>...</color>
+Build New Rocket=造新箭
+- Part Name -=-机件之名-
+Get Full Version=得完本
+Share=<color\=#C0C0FF>共享</color>
+Label=签
+New=<color\=#FFC801>新</color>
+Save=<color\=#01E6FF>存</color>
+Load=<color\=#01E6FF>载</color>
+Blueprints=<color\=#01E6FF>蓝图</color>
+Import=引
+Download Blueprint=<color\=#01E6FF>下蓝图</color>
+Upload Blueprint=<color\=#01E6FF>上载蓝图</color>
+Other=其余
+Structural=构
+Aerodynamics=气动
+Basics=基
+Fairings=整流罩
+Engines=引擎
+Exit To Space Center=返天舟司
+Share Blueprint=<color\=#01E6FF>共蓝图</color>
+Video Tutorials=一面墙...
+Example Rockets=箭例
+Clear=<color\=#FF0000>清</color>
+Save Blueprint=<color\=#01E6FF>存蓝图</color>
+Cheats=<color\=#EA01FF>秘术</color>
+Load Blueprint=<color\=#01E6FF>载蓝图</color>
+Docking Tutorial=对接授
+Moon Tutorial=奔月授
+Orbit Tutorial=入轨授
+Part Count=机件之数
+Map=舆图
+Exit To Main Menu=返主帏
+Title=题
+Quicksaves=速存
+Continue Build=续造
+Button Text=钮文
+Resource name=资之名
+Close game?=阖戏否？
+Loading...=载中...
+Solar System:=星宿：
+Select world's solar system=择世之星系
+Delete world?=删世否？
+View Flight Log=览飞志
+Overwrite blueprint=覆写蓝图
+New blueprint=新蓝图
+Mod=模组
+Would you like to relaunch the game now so that the changes take effect?=欲即重启戏以应其变否？
+Relaunch=重启
+Colonies=基邑
+Part Editor=机件编修
+Select a part=择一机件
+Reset=重置
+Submit=呈
+Colony Menu=基邑册
+Back=返
+Go=往
+width=广
+Orbit Height:=轨高
+Counterclockwise:=逆日
+Projected Orbit=预轨
+No=否
+Yes=然
+Surface Angle:=表角
+Duplicate=复刻
+Open Colony=启基邑册
+Open Menu=启册
+Multi-player Mod=众弈模组
+Create a room=辟室
+Create Room=辟室
+Create=创
+Join a room=入室
+Join Room=入室
+Join=入
+Player name=弈者名
+Room name=室名
+Room port=室埠
+Room Id=室符
+Server IP=侍者IP
+Server port=侍者埠
+Multi-Player Mod - Server=<color\=#00FFFF>众弈侍者</color>
+Multi-Player Mod - Player List=<color\=#00FFFF>弈者册</color>
+Input Message=<color\=#00FFFF>入讯</color>
+Player List=弈者册
+Close Server=<color\=#FF0000>阖侍者</color>
+Send=<color\=#00FFFF>发</color>
+More Parts=众机件
+Lasers=光铳
+
+[Setting]
+Conic Sections=轨测精
+FPS=帧率
+Anti Aliasing=抗齿
+Borderless=无疆
+Camera Shake=目摇
+Window mode=牖式
+Reset To Default=复初
+Scale UI=缩UI
+Opacity UI=UI之晦明
+Sound=声
+Music=乐
+Video Settings=视设
+Resolution=辨
+Vertical Sync=垂同
+FXAA=FXAA
+Unlimited=无穷
+Off=闭
+Option A=设甲
+Fullscreen=满牖
+On=启
+Audio Settings=声设
+Keybindings=键契
+Windowed=牖式
+Interior View: On=内视:启
+Interior View: Off=内视:闭
+Position=位
+Orientation=幅/向
+Double Variables=浮点之变
+Bool Variables=是非之变
+String Variables=字串之变
+state=状
+state_target=的
+engine_on=引擎启
+width_original=广_原
+width_a=广_甲
+width_b=广_乙
+height=高
+fuel_percent=火量
+color_tex=色_纹
+shape_tex=形_纹
+size=幅
+Stretch Window In Height=于牖内尽显诸参
+Numbers Change Step=数之步
+Degrees Change Step=度之步
+Window Width=牖广
+Info Overload=文牍重载
+Docking Ports=<color\=#00FFFF>对接之口</color>
+Display CoM=<color\=#00FFFF>显质心</color>
+Thrust Vectors=<color\=#00FFFF>推力之矢</color>
+Engine Heat=<color\=#00FFFF>引擎热域</color>
+Part Colliders=<color\=#00FFFF>机件之囿</color>
+Terrain Colliders=<color\=#00FFFF>星辰之囿</color>
+Aero Overlay=<color\=#00FFFF>表阻</color>
+Change Outlines=<color\=#00FFFF>易轮廓</color>
+Load Distances=<color\=#00FFFF>载距</color>
+Free Cam=<color\=#00FFFF>游目</color>
+Interior View=<color\=#00FFFF>内视</color>
+Despawn Hitbox=<color\=#00FFFF>发区之囿</color>
+
+[Game]
+ERROR: Cant find heightmap:=显此讯者，盖因<size\=25>彼</size>1.6.00.11之谬，毋需理睬
+Get Full Version %price%=购<color\=#2486E7>滚</color>木
+Restore Purchases=复购
+Titan=土卫六
+Rhea=土卫五
+Dione=土卫四
+Tethys=土卫三
+Enceladus=土卫二
+Mimas=土卫一
+Pan=土卫十八
+Iapetus=土卫八
+Titania=天卫三
+Umbriel=天卫二
+Ariel=天卫一
+Oberon=天卫四
+Puck=天卫十五
+Miranda=天卫五
+Naiad=海卫三
+Proteus=海卫八
+Triton=海卫一
+Charon=卡戎
+Texture Pack=纹帙
+Crew=乘员
+Rotate part=旋机件
+Flip part=翻机件
+Undo=撤
+Toggle ignition=易点火之关
+Turn rocket=旋机件
+Toggle RCS=易RCS
+Activate stage=启级
+Toggle map=易舆图
+Timewarp=光阴曲
+Toggle console=易控台
+Switch rocket=易机件
+Download Mods=下载模组
+Open Mods Folder=启模组之箧
+Min/Max throttle=极小/极大之阀
+Adjust throttle=调阀
+Redo=复
+Scale: 1:20\nSpecific Impulse: 1x\nTank Dry Mass: 1x\nEngine Mass: 1x=比：一廿\n比冲：一乘\n箱干质：一乘\n引擎质：一乘
+Scale: 1:10\nSpecific Impulse: 1x\nTank Dry Mass: 1x\nEngine Mass: 1x=比：一十\n比冲：一乘\n箱干质：一乘\n引擎质：一乘
+Scale: 1:1\nSpecific Impulse: 1.5x\nTank Dry Mass: 0.25x\nEngine Mass: 0.5x=比：一\n比冲：一点五乘\n箱干质：零点二五乘\n引擎质：零点五乘
+Launch=<color\=#00FF00>发</color>
+Height=高
+Parts=机件
+Mass=质
+Thrust=推力
+Launch Anyway=必发
+Cannot save an empty blueprint=<color\=#FF0000>空蓝圖不可存</color>
+Thrust / Weight=推质比
+Move Rocket=徙箭
+Clear build area?=清营造区否？
+Moon Lander=月舟
+Two Stage Rocket=二级箭
+Basic Rocket=基箭
+Three Stage Rocket=三级箭
+Height (Terrain)=<color\=#FF0000>再不<i>缓</i>\n则<b>坠矣</b>!</color>
+Liquid fuel:=液火：
+Timewarp Here=于此曲时
+RCS=RCS
+IGNITION=推
+End Mission=终务
+Navigate To=航于
+Throttle=<color\=#00FFFF>阀</color>
+Velocity=速\n<size\=12><color\=#FFEA00>汉化交流群1132931066</color></size>
+Steer rocket=舵机件
+Toggle throttle=启/闭<color\=#00FFFF>阀</color>
+Clear Debris=清残骸
+Focus=聚
+Switch To=易至
+  Arcadia Planitia=  阿卡迪亚原
+\n\nHellas Planitia=\n\n希腊原
+Valles Marineris\n\n=水手谷\n\n
+Revert To Build=复于营造
+Revert To Launch=复于发
+Load Quicksave=载速存
+Olympus Mons\n\n=奥林匹斯山\n\n
+\n\nCaptured Asteroid=\n\n获星
+  Utopia Planitia=  乌托邦原
+Caloris Planitia  =卡路里原  
+Tycho Crater  =第谷坑  
+\n\nCopernicus Crater=\n\n哥白尼坑
+\n\nSea of Tranquility=\n\n静海
+  Sea of Serenity=  澄海
+Atalanta Planitia  =亚特兰大原  
+Revert 30 Sec=复三十秒
+Revert 3 Min=复三刻
+Create Quicksave=创速存
+Clear debris?\n\nThis will remove all uncontrollable rockets=清残骸否？\n此举将尽除诸不可控之箭\n(要：或含未接合之天宫机件)
+WARNING:\nThis will undo all progress since last launch=警：\n此举将撤自上发之诸进
+Engine On=引擎启
+Crashed into the surface of the Earth=触地表
+\n\nLavinia Planitia=\n\n拉维尼娅原
+\n\nOcean of Storms=\n\n风暴洋
+Borealis Planitia\n\n=北原\n\n
+Jezero Crater  =耶泽洛坑  
+\n\nGale Crater=\n\n盖尔坑
+Gimbal on=万象启
+Engine on=引擎启
+Engine off=引擎闭
+Engine Off=引擎闭
+\n\nPhobos=\n\n火卫一
+Deployed=展
+Maxwell Montes\n\n=麦克斯韦山\n\n
+Recover=复
+Rocket=箭
+Electricity=电
+Power=力
+Move using RCS=借RCS以徙
+Reached 1000m altitude=抵千丈高
+Reached 15km altitude=抵十五千丈高
+Passed the Karman line, leaving the\natmosphere and reaching space=越卡门线，离气而入宙
+No Liquid fuel source=无液火之源
+Entered Earth's lower atmosphere=入地球下气
+Symmetry: Off=对称：闭
+Symmetry: On=对称：启
+Import=引
+Saving...=存中...
+Rover wheel On=巡轮启
+Rover wheel Off=巡轮闭
+Reached 5km altitude=抵五千丈高
+Reached 10km altitude=抵十千丈高
+Reached low Earth orbit=抵地球下轨
+Out of Liquid fuel=液火竭
+Track=聚
+Stop Tracking=止聚
+Destroy=毁
+Sun=日
+Mercury=辰星
+Venus=太白
+Earth=地
+Mars=荧惑
+Jupiter=岁星
+Power:=力：
+Io=木卫一
+Europa=木卫二
+Ganymede=木卫三
+Callisto=木卫四
+Deimos=火卫二
+Moon=月
+Vesta=灶神星
+Ceres=谷神星
+Pallas=智神星
+Saturn=镇星
+Uranus=天星
+Neptune=海星
+Pluto=冥星
+Haumea=妊神星
+Makemake=鸟神星
+Halley=哈雷彗
+Unfocus=散
+Orcus=亡神星
+Eris=阋神星
+Quaoar=创神星
+Encounter=遇
+RCS Off=RCS闭
+RCS On\n\nUse [Q,E] to turn, [W,A,S,D] to move=RCS启\n\n以[Q，E]转，以[W，A，S，D]徙
+Transfer Window=转换之窗
+Escape=逸
+Captured into high Moon orbit=获入月上轨
+Captured into low Moon orbit=获入月下轨
+Descended to low Moon orbit=降至月下轨
+Destroy debris?=毁残骸否？
+Destroy Debris=毁残骸
+End Navigation=终航
+Velocity (Relative)=速(对)
+Distance (Relative)=距(对)
+Reached low Moon orbit=抵月下轨
+Reached high Moon orbit=抵月上轨
+A blueprint with this name already exists=同名蓝图已有
+Rendezvous=会
+Pause=驻
+Toggle transfer mode=易转换之式
+Decreases how many turns into the future ANAIS will calculate encounters.\n\nYou will get encounters sooner, but you may miss more efficient ones farther in the future.\n\nTip: set this to 0 to remove all approach lines=减ANAIS将来演算相遇之数。\n汝将速遇，然或失将来之更效者。\n要：设此为〇以尽除诸引道线
+Increases how many turns into the future ANAIS will calculate encounters.\n\nA better encounter may be found farther in the future, but you will have to wait longer.=增ANAIS将来演算相遇之数。\n更善之遇或于更远之将来得，然汝需待更久。
+Prograde=顺驰
+Target=状_的
+Surface=垂
+None=无
+(Encounter)=(遇)
+Create Colony=营造基邑
+Focus Planet=聚星
+Orbit=轨
+Insert resources to the colony=纳资于基邑
+
+[Part]
+Saturn MLV=土星多级运载箭
+Apollo Applications=阿波罗用
+Saturn C-series=土星丙列
+Eyes Turned Skywards=仰天之目
+Other related stuff=余相关者
+Star 3-31=星 三-卅一
+Star 37=星 卅七
+Star 48-63=星 四八-六三
+Utility=器
+Procedural Parts (Old)=可调机件(旧)
+Procedural Parts=可调机件
+Fuels=火
+RSA Aerodynamics=RSA气动
+RSA Science=RSA格物
+RSS Engines=RSS引擎
+Small Parts=小机件
+SpaceX Engines=SpaceX引擎
+SpaceX Parts=SpaceX机件
+Starlink=星链
+Adaptive Fairings=自适整流罩
+Saturn Intermediate=土星中阶
+Boosters+=助推+
+Big Fuel Tanks=大火箱
+Big Fairings=大整流罩
+Dragon=龙舟
+RealEngines=实引擎
+N2O4's Parts=N2O4之机件
+Utilities=用
+Falcon 9=猎鹰九
+Launch Umbilical Tower=发塔
+Additional Launch Vehicles=余发载之具
+Air=气
+Jet Fuel=喷火
+Steam=汽
+ALC Cargo=ALC货
+Better RCS=更善RCS
+BR-Apollo Extras=BR-阿波罗补
+Apollo Spacecraft=阿波罗天舟
+Saturn I=土星甲
+Skylab=天宫
+Saturn IB=土星甲乙
+EUP Engines=EUP引擎
+Landing Systems=着陆之制
+Nuclear Space Ship Parts=核天舟机件
+Hopiter's Real engines=Hopiter之实引擎
+Station and base parts=天宫与基邑机件
+Falcon 9 and Heavy=猎鹰九与重
+Falcon Compatability=猎鹰契
+Starlink All In One=星链合一
+Starlink Holder=星链架
+Logic Gates=逻门
+Logic Parts=逻件
+Better Chutes=更善伞
+RSA Engines=RSA引擎
+RSA Fuels=RSA火
+Solid Fuel=固火
+Teo's Launchtowers=Teo之发塔
+Saturn V=土星戊
+AEP Fuels=AEP火
+Unmanned Probe=无人探器<color\=#FFFF00>(置载人舱当置此)</color>
+Hydrogen=轻气
+a tank with hydrogen=载轻气之火箱
+Lithium=锂
+a tank with lithium=载锂之火箱
+This Heat Shield when moving can protect a larger area from the scorching heat when entering the atmosphere=此热障，动时可护更广之域免于入气时之灼热
+Has high thrust, low efficiency\nCannot be turned off or throttle once ignite=具高推，低效\n既燃不可闭或调阀
+an RCS which burns helium3=一RCS，燃氦三
+Helium 3=氦三
+a helium3 tank which can connect 24wide parts and 12 wide parts=一氦三箱，可接廿四宽与十二宽之机件
+an 24 wide helium3 tank=一廿四宽氦三箱
+an ion engine which burns lithium=一离子引擎，燃锂
+The largest engine which burns helium3=至大之引擎，燃氦三
+a stronger ion engine=一更强之离子引擎
+an engine which burns helium3=一引擎，燃氦三
+a super large engine which burns helium3=一超巨引擎，燃氦三
+Uradium=铀
+an engine which use nuclear reactor to heat up hydrogen\n[WARNING: YOU CAN'T REMOVE OR ADD URADIUM FROM IT]=一引擎，用核炉以热轻气\n[警：汝不可去之或增铀]
+The biggest heat sink which is acturally useless but can make your ship looks better=至大之散热，实无用，然可饰汝舟
+A large heat sink which is acturally useless but can make your ship looks better=大之散热，实无用，然可饰汝舟
+A midiuem heat sink which is acturally useless but can make your ship looks better=中之散热，实无用，然可饰汝舟
+A small heat sink which is acturally useless but can make your ship looks better=小之散热，实无用，然可饰汝舟
+A tiny heat sink which is acturally useless but can make your ship looks better=微之散热，实无用，然可饰汝舟
+A parachute used for landing=用以着陆之伞
+Max deploy height=展之极高
+Capsule=载人舱
+Parachute=伞
+A small capsule, carrying one astronaut=一小舱，载一航者
+Torque=矩
+A heat resistant shield used to survive atmospheric reentry=耐热之障，用以于再入气时存
+Heat Shield=热障
+Vertical separator, used to detach empty stages=立分离者，用以离空级
+Stage Separator=多级分离者
+Separation force=离力
+Heat tolerance=耐热
+A fuel tank carrying liquid fuel and liquid oxygen=载液火与液氧之火箱
+Liquid fuel=液火
+A high thrust - lower efficiency engine, normally used in the first stage of a rocket=一高推、低效之引擎，常用于箭之首级
+Efficiency=效
+Hawk Engine=鹰引擎
+High efficiency, low thrust. Used in space when high thrust isn't a priority=高效，低推。于宙间高推非先时用之
+Valiant Engine=勇引擎
+A tiny engine used for landers=用于着陆器之微引擎
+Kolibri Engine=蜂鸟引擎
+A set of small directional thrusters, used for docking=一组小定向推器，用以对接
+RCS Thruster=RCS推器
+Horizontal separator, used for detaching side boosters=侧分离者，用以离侧助推
+Side Separator=侧分离者
+An aerodynamic nose cone, used to improve the aerodynamics of side boosters=气动首锥，用以善侧助推之气动
+Aerodynamic Nose Cone=气动首锥
+An extendable and retractable leg used for landing on the surface of moons and planets=一可伸收之足，用以着陆于月与星之表
+Landing Leg=着陆足
+Redstone Atlas=红石擎天
+12 Wide=十二宽
+8 Wide=八宽
+6 Wide=六宽
+10 Wide=十宽
+Fuel Tank=火箱
+Titan Engine=泰坦引擎
+Frontier Engine=边陲引擎
+A low thrust engine with an incredibly high efficiency=低推引擎，效极高
+Ion Engine=离子引擎
+An aerodynamic fuselage, used to cover engines=气动机身，用以覆引擎
+Aerodynamic Fuselage=气动机身
+An aerodynamic fairing, used to encapsulate payloads=气动整流罩，用以裹载
+Fairing=整流罩
+A light and strong structural part=轻而坚之构件
+Structural Part=构件
+A docking port which can be used to connect two vehicles together=一对接之口，可接二载具为一
+Docking Port=对接口
+An unmanned probe, used for one way missions=无人探器，用于单向之务
+Probe=探器
+Rover wheel used to drive on the surface of planets=用以驶于星表之巡轮
+Rover Wheel=巡轮
+A solar panel that generates power when extended=一太阳能板，展时生力
+Solar Panel=太阳能板
+Solid fuel=固火
+Burn Time=燃时
+Launch Escape System=逃塔
+Separator=分离者
+Fuselage=机身
+A-7 Engine=甲-七引擎
+Retro Pack=返器
+Adapter=转换者
+Cover=盖
+Side Cover=侧盖
+LR-105-5 Engine=LR-一〇五-五引擎
+Engine Base=机座
+LR-89-5 Engine=LR-八九-五引擎
+Antenna=天线
+It's other telecommunication antenna=此乃他通信天线
+It's only a telecommunication dish=此仅一通信盘
+Telecommunication Dish=通信盘
+Weather balloon=气象球
+A deployable balloon that operates without any fuel or energy.=一可展之球，无需火或力而行。
+Construction Cargo=营造之货
+Allow transport construction materials=允运营造之材
+Construction Material=营造材
+Continuous track is a system of vehicle propulsion. This part need electricity=连轨者，载具推之制也。此件需电。
+Allow transport electronic components=允运电子之件
+This part allows you to collect resources from the surface of the planet. Need electricity=此件许汝集资于星表。需电。
+Electronic Component=电子件
+Excavator=掘器
+This part allows you to scan planet surfaces from space. This part needs electricity.=此件许汝自宙扫星表。需电。
+GeoEye=地眼
+It's a hinge=此乃一枢
+Hinge=枢
+Material=材
+Rocket Material=箭材
+Move things!=徙物！
+Piston=柱
+Parts Cargo=机件之货
+Allow transport rocket parts=允运箭件
+An electric rotor that spins at high speeds and generates thrust depending on atmospheric density.=一电转子，高速旋，依气密生推。
+Allow transport of material. this part is needed to extract resources from the surface=允运材。此件乃自表取资所需
+Material Cargo=材货
+Rotor=转子
+It can be seen from miles away (literally) and is useful as a mark of colonies=可自数里外见之(实)，为基邑之标记甚善
+Ant Laser=蚁光铳
+Destroy things from a distance with this mighty laser!=以此强光铳自远毁物！
+Launches a powerful laser projectile.=发强光铳弹。
+Walker Bomb=行者爆
+Destroying UFOs has never been easier! (Made for ground usage)=毁幽浮从未如此易！(为地用而制)
+A wall of temperature!=温之墙！
+Big Demon Core=大魔核
+Great for defense as it launches balls of plasma to destroy stuff in its path=甚善守，因其发等离子球以毁道中之物
+Control the range of the laser! Brought to you by TheUnknownTM Technologies=控光铳之域！TheUnknownTM Technologies奉上
+Move with the throttle (will stay at normal rotation if ignition is disabled)=随阀而徙(若点火闭，则持常旋)
+Blows up, I think.=爆矣，吾思。
+Looks neat.=观之洁。
+Found underground somewhere by a group of teens, probably a bit dangerous.=为一群少者于地下某处得，或略险。
+Creates a giant ball of destruction for a short period of time before self destructing. It cannot be taken to space or transported at high speeds.=于自毁前，短时造一巨毁球。不可携至宙或高速运之。
+Designer Nuke=匠核
+Nuke=核
+Plasma Sheild=等离子障
+Manually rotated laser=手转光铳
+Anti-Missile Laser=反飞弹光铳
+Plasma Gun=等离子铳
+Laser Turret=光铳台
+SADER #8.26=萨德尔#八.二六
+Titan Laser=泰坦光铳
+Ranged Laser=定距光铳
+RGB Laser=红绿蓝光铳
+Caterpillar=履
+Electronic Cargo=电子货
+
+[Cheat]
+Infinite Fuel=<color\=#FFAF01>核聚变之力(无穷火)</color>
+No Heat Damage=<color\=#FFAF01>超级异纤(无热伤)</color>
+Infinite Build Area=<color\=#FFAF01>大张旗鼓(无穷营造区)</color>
+No Collision Damage=<color\=#FFAF01>金刚不坏纤(无触伤)</color>
+No Gravity=<color\=#FFAF01>独行月(无重)</color>
+No Atmospheric Drag=<color\=#FFAF01>气乃毒？(无气阻)</color>
+Part Clipping=<color\=#FFAF01>四维(机件相覆)</color>
+No Burn Marks=<color\=#FFAF01>食德芙矣(无灼痕)</color>
+Teleporter=瞬移
+Teleport=<color\=#FFAF01>遁</color>
+Refill Fuel Tanks=<color\=#FFAF01>无中生火</color>
+Set Orbit=设轨
+Change Planet=易星
+Unsafe Mode=危式
+Set Location=设位
+Set location=设位
+Teleporter by Osmo=Osmo之瞬移
+Select a planet from the list below, then press the "Teleport to" button to teleport.=自下表择一星，后击“瞬移至”钮以瞬移。
+
+[Other]

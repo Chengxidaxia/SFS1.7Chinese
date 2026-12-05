@@ -1,0 +1,42 @@
+{
+  "Active Cheats": {
+    "Settings": {},
+    "Visible": true
+  },
+  "Rocket Info": {
+    "Settings": {
+      "Acceleration Interval": 0.25,
+      "Accurate TWR": true,
+      "Accurate G-Force": true
+    },
+    "Visible": true
+  },
+  "Planet Info": {
+    "Settings": {},
+    "Visible": true
+  },
+  "Atmo Info": {
+    "Settings": {
+      "Hide Parachute Info": false
+    },
+    "Visible": true
+  },
+  "Part Count": {
+    "Settings": {},
+    "Visible": true
+  },
+  "Resource Counts": {
+    "Settings": {
+      "Show Percentages": false,
+      "Decimals": 3
+    },
+    "Visible": true
+  },
+  "Misc. Info": {
+    "Settings": {
+      "FPS Interval": 0.5,
+      "Physics FPS Interval": 0.5
+    },
+    "Visible": true
+  }
+}

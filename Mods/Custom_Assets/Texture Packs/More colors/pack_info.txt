@@ -1,0 +1,10 @@
+{
+  "DisplayName": "More colors", 
+  "Version": "1.0", 
+  "Description": "Added more color textures to SFS.", 
+  "Author": "SFSGamer", 
+  "ShowIcon": false, 
+  "Icon": null, 
+  "name": "", 
+  "hideFlags": 0 
+}

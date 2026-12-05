@@ -1,0 +1,132 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 3225,
+    "radiusDifficultyScale": {},
+    "gravity": 0.01984,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 1000.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.234,
+      "g": 0.222,
+      "b": 0.210,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "Sawiskera",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Soft_Rocks",
+      "surfaceTextureSize_A": {
+        "x": 35.0,
+        "y": 15.0
+      },
+      "surfaceTexture_B": "Hard_Rocks",
+      "surfaceTextureSize_B": {
+        "x": -70.0,
+        "y": -30.0
+      },
+      "terrainTexture_C": "Limestone",
+      "terrainTextureSize_C": {
+        "x": 120.0,
+        "y": 40.0
+      },
+      "surfaceLayerSize": 120.0,
+      "minFade": 0.0,
+      "maxFade": 0.8,
+      "shadowIntensity": 3.5,
+      "shadowHeight": 5.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( Sawiskera.txt, 20263.27261565416, 1100)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 20263.27261565416, 1100)",
+        "OUTPUT = AddHeightMap( Perlin, 6754.424205218055, 45)",
+        "OUTPUT = AddHeightMap( Mountain.png, 10131.63630782708, 70)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 1688.606051304513, 12)",
+        "OUTPUT = AddHeightMap( Craters, 1688.606051304513, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1350.884841043611, 8)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( Sawiskera.txt, 40526.54523130833, 1100)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 40526.54523130833, 1100)",
+        "OUTPUT = AddHeightMap( Perlin, 6754.424205218055, 45)",
+        "OUTPUT = AddHeightMap( Mountain.png, 10131.63630782708, 70)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 1688.606051304513, 12)",
+        "OUTPUT = AddHeightMap( Craters, 1688.606051304513, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1350.884841043611, 8)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( Sawiskera.txt, 405265.4523130833, 11000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 405265.4523130833, 11000)",
+        "OUTPUT = AddHeightMap( Perlin, 6754.424205218055, 45)",
+        "OUTPUT = AddHeightMap( Mountain.png, 101316.3630782708, 700)",
+        "OUTPUT = AddHeightMap( Mountain.png, 10131.63630782708, 70)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 1688.606051304513, 12)",
+        "OUTPUT = AddHeightMap( Craters, 16886.06051304513, 90)",
+        "OUTPUT = AddHeightMap( Craters, 1688.606051304513, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1350.884841043611, 8)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.3,
+      "minSize": 0.2,
+      "maxSize": 0.9,
+      "powerCurve": 4.0,
+      "maxAngle": 45.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 10000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.3,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Teharonhiawako-Sawiskera",
+    "semiMajorAxis": 961193.76896479873740090497229256040865004484242078043800453881306327812321249969013715663748261901133032329432957119102639551544058422013159145525112709111790627425222321324571531631680492610897574587020802567614303940770220312639055622527383141544815341819486173351986491906548424955825904675898975302918179118443389107495314941921233202315283678092724843050724059059441618,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.2494,
+    "argumentOfPeriapsis": 20.1,
+    "direction": -4,
+    "multiplierSOI": 0.1,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

@@ -1,0 +1,590 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "H-1",
+      "p": {
+        "x": 1.0,
+        "y": -31.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "H-1",
+      "p": {
+        "x": -1.0,
+        "y": -31.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Gimbal H-1",
+      "p": {
+        "x": -2.5,
+        "y": -31.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Gimbal H-1",
+      "p": {
+        "x": 2.5,
+        "y": -31.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "S-IB Fins",
+      "p": {
+        "x": 0.0,
+        "y": -30.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "S-IVB Engine Mount Series 200",
+      "p": {
+        "x": 0.0,
+        "y": -4.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 5.0,
+        "width_a": 1.0,
+        "width_b": 5.0,
+        "height": 2.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "SaturnWhite",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Rocketdyne J-2",
+      "p": {
+        "x": 0.0,
+        "y": -4.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      },
+      "T": {
+        "color_tex": "SaturnWhite",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IVB Ullage Motor",
+      "p": {
+        "x": 2.995,
+        "y": -1.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "height": 2.5,
+        "fuel_percent": 1.0,
+        "force_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "S-IVB Ullage Motor",
+      "p": {
+        "x": -2.995,
+        "y": -1.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "height": 2.5,
+        "fuel_percent": 1.0,
+        "force_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "S-IVB Fuel Tank Series 200",
+      "p": {
+        "x": 0.0,
+        "y": -0.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "height": 9.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "Saturn_Vertical_Half",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Instrument Unit",
+      "p": {
+        "x": 0.0,
+        "y": 7.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 6.5
+      },
+      "T": {
+        "color_tex": "Instrument_Unit",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "SLA Hinged",
+      "p": {
+        "x": 0.0,
+        "y": 11.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 3.6,
+        "width_a": 5.5,
+        "width_b": 3.6,
+        "height": 6.5,
+        "force_percent": 0.5,
+        "state": 0.0,
+        "time": 0.0,
+        "stage": 0.0
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": false
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Service Module",
+      "p": {
+        "x": 0.0,
+        "y": 18.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width_a": 4.0,
+        "width_b": 4.0,
+        "height": 3.8,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "Service_Tank_Tex_Skylab",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Apollo Heat Shield",
+      "p": {
+        "x": 0.0,
+        "y": 22.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      }
+    },
+    {
+      "n": "Command Module",
+      "p": {
+        "x": 0.0,
+        "y": 22.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "T": {
+        "color_tex": "Command_Tex_Skylab",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Apollo Parachute",
+      "p": {
+        "x": 0.0,
+        "y": 24.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "deploy_state": 0.0,
+        "animation_state": 0.0
+      }
+    },
+    {
+      "n": "Apollo Parachute",
+      "p": {
+        "x": 0.0,
+        "y": 24.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "deploy_state": 0.0,
+        "animation_state": 0.0
+      }
+    },
+    {
+      "n": "SPS",
+      "p": {
+        "x": 0.0,
+        "y": 18.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "HGA": 0.0,
+        "HGA_State": 0.0
+      },
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Forward Heat Shield",
+      "p": {
+        "x": 0.0,
+        "y": 24.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "force_percent": 0.5,
+        "cone": 0.0,
+        "cone_target": 0.0
+      },
+      "T": {
+        "color_tex": "FHS_Skylab",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Service Module Decoupler",
+      "p": {
+        "x": 0.0,
+        "y": 21.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 4.0,
+        "width_b": 4.0,
+        "height": 0.55500185489654541,
+        "height_max": 0.555,
+        "force_percent": 1.0
+      },
+      "T": {
+        "color_tex": "Service_Sep_Tex",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Service Module RCS",
+      "p": {
+        "x": 0.0,
+        "y": 21.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "IB S-IVB Aft Interstage",
+      "p": {
+        "x": 0.0,
+        "y": -8.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 9.6,
+        "width_a": 6.1,
+        "width_b": 6.1,
+        "height": 5.5,
+        "force_percent": 0.5,
+        "retro": 0.0,
+        "retrostate": 0.0,
+        "taper": 0.0,
+        "tapertime": 0.0,
+        "fuel_percent": 1.0
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true,
+        "primed": false
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IB",
+      "p": {
+        "x": 0.0,
+        "y": -9.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 6.5,
+        "width_a": 6.5,
+        "width_b": 6.5,
+        "height": 9.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "SaturnWhite",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "LES",
+      "p": {
+        "x": 0.0,
+        "y": 26.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 0.6,
+        "height": 6.0,
+        "fuel_percent": 1.0,
+        "fuel_percent2": 1.0,
+        "LES_state": 0.0,
+        "mass2": 0.99999997764825821
+      },
+      "B": {
+        "primed": false,
+        "primed2": false
+      }
+    },
+    {
+      "n": "Docking Probe",
+      "p": {
+        "x": 0.0,
+        "y": 24.5999985
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 0.95,
+        "force_percent": 0.5
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "stageId": 2,
+      "partIndexes": [
+        7,
+        8,
+        21
+      ]
+    },
+    {
+      "stageId": 3,
+      "partIndexes": [
+        6,
+        7,
+        8,
+        23
+      ]
+    },
+    {
+      "stageId": 4,
+      "partIndexes": [
+        11,
+        17
+      ]
+    },
+    {
+      "stageId": 5,
+      "partIndexes": [
+        19
+      ]
+    },
+    {
+      "stageId": 6,
+      "partIndexes": [
+        24
+      ]
+    },
+    {
+      "stageId": 7,
+      "partIndexes": [
+        18
+      ]
+    },
+    {
+      "stageId": 8,
+      "partIndexes": [
+        15,
+        16
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

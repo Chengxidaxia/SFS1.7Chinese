@@ -1,0 +1,1 @@
+{"astronauts":[],"crew_World":[],"eva":[],"flags":[],"collectedRocks":{}}

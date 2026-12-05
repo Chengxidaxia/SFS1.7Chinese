@@ -1,0 +1,350 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": -4.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 8.0,
+        "width_a": 8.0,
+        "width_b": 8.0,
+        "height": 1.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Test Engine Ramjet",
+      "p": {
+        "x": 6.5,
+        "y": -4.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 5.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": true
+      }
+    },
+    {
+      "n": "Valiant RCS",
+      "p": {
+        "x": 6.0,
+        "y": -3.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "Test Engine Ramjet",
+      "p": {
+        "x": 13.5,
+        "y": -4.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 5.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": true
+      }
+    },
+    {
+      "n": "Valiant RCS",
+      "p": {
+        "x": 14.0,
+        "y": -3.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "Separator",
+      "p": {
+        "x": 10.0,
+        "y": -4.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "width_b": 2.0,
+        "height": 1.5,
+        "height_max": 4.0,
+        "force_percent": 0.5
+      },
+      "T": {
+        "color_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -7.5
+      },
+      "o": {
+        "x": 0.5,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "gold",
+        "shape_tex": "Rivets"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -7.5
+      },
+      "o": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "gold",
+        "shape_tex": "Rivets"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": -8.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": 0.1,
+        "z": 180.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 7.0,
+        "fuel_percent": 6.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -6.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width": 1.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Capsule",
+      "p": {
+        "x": 10.0,
+        "y": -6.5
+      },
+      "o": {
+        "x": 0.1,
+        "y": 0.5,
+        "z": 180.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "temperature": "-Infinity"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -9.0
+      },
+      "o": {
+        "x": 0.03125,
+        "y": 0.25,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "RA LES",
+      "p": {
+        "x": 9.5,
+        "y": -4.0
+      },
+      "o": {
+        "x": 0.5,
+        "y": -0.3,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "fuel_percent": 1.0,
+        "sequence": 0.0
+      },
+      "B": {
+        "auto_detach": true,
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "gold",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "RA LES",
+      "p": {
+        "x": 10.5,
+        "y": -4.0
+      },
+      "o": {
+        "x": -0.5,
+        "y": -0.3,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "fuel_percent": 1.0,
+        "sequence": 0.0
+      },
+      "B": {
+        "auto_detach": true,
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "gold",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Separator",
+      "p": {
+        "x": 10.0,
+        "y": -9.0
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "width_b": 1.0,
+        "height": 1.0000009536743164,
+        "height_max": 4.0,
+        "force_percent": 0.5
+      },
+      "T": {
+        "color_tex": ""
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        12,
+        13
+      ]
+    },
+    {
+      "stageId": 2,
+      "partIndexes": [
+        5
+      ]
+    },
+    {
+      "stageId": 3,
+      "partIndexes": [
+        14
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

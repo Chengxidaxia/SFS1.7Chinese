@@ -1,0 +1,3162 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 11.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 9.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 13.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 14.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 12.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 7.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 8.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 6.0,
+        "y": -14.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -14.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -13.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 11.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 9.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 13.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 14.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 12.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 7.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 8.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 11.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 11.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 9.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 9.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 13.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 13.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 14.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 14.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 12.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 12.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 7.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 7.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 8.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 8.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Small Fairing",
+      "p": {
+        "x": 5.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 10.0,
+        "force_percent": 0.5
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 6.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -15.2000008
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 6.0,
+        "y": -12.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -12.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 6.0,
+        "y": -11.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 6.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "Small Fairing",
+      "p": {
+        "x": 5.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 10.0,
+        "force_percent": 0.5
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 7.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 8.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 9.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 10.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 11.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 12.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 13.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 14.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 6.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 7.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 8.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 9.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 10.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 11.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 12.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 13.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 14.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 6.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 7.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 8.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 9.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 10.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 11.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 12.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 13.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 14.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "Small Fairing",
+      "p": {
+        "x": 5.0,
+        "y": -11.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 10.0,
+        "force_percent": 0.5
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Fairing",
+      "p": {
+        "x": 10.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 9.8000001907348633,
+        "width_a": 9.8000001907348633,
+        "width_b": 9.8000001907348633,
+        "height": 6.0,
+        "force_percent": 0.5
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true,
+        "adapt_to_tank": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        138,
+        110,
+        100
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

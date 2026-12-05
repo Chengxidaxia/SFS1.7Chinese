@@ -1,0 +1,125 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 4250,
+    "radiusDifficultyScale": {},
+    "gravity": 0.024,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 1000.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.1,
+      "g": 0.082,
+      "b": 0.063,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "1994 EV3",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Dust",
+      "surfaceTextureSize_A": {
+        "x": 20.0,
+        "y": 12.0
+      },
+      "surfaceTexture_B": "Dark_Dust",
+      "surfaceTextureSize_B": {
+        "x": 50.0,
+        "y": 32.0
+      },
+      "terrainTexture_C": "Dust",
+      "terrainTextureSize_C": {
+        "x": 90.0,
+        "y": 60.0
+      },
+      "surfaceLayerSize": 70.0,
+      "minFade": 0.0,
+      "maxFade": 0.6,
+      "shadowIntensity": 3.5,
+      "shadowHeight": 6.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( EV3.txt, 26703.53755551324, 800)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 26703.53755551324, 800)",
+        "OUTPUT = AddHeightMap( Craters, 2670.353755551324, 20)",
+        "OUTPUT = AddHeightMap( Mountain1.png, 3814.791079359034, 30)",
+        "OUTPUT = AddHeightMap( Craters, 1335.176877775662, 5)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( EV3.txt, 53407.07511102648, 1600)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 53407.07511102648, 1600)",
+        "OUTPUT = AddHeightMap( Craters, 2670.353755551324, 20)",
+        "OUTPUT = AddHeightMap( Mountain1.png, 3814.791079359034, 30)",
+        "OUTPUT = AddHeightMap( Craters, 1335.176877775662, 5)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( EV3.txt, 534070.7511102648, 16000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 534070.7511102648, 16000)",
+        "OUTPUT = AddHeightMap( Craters, 26703.53755551324, 200)",
+        "OUTPUT = AddHeightMap( Craters, 2670.353755551324, 20)",
+        "OUTPUT = AddHeightMap( Mountain1.png, 3814.791079359034, 30)",
+        "OUTPUT = AddHeightMap( Craters, 1335.176877775662, 5)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.6,
+      "minSize": 0.1,
+      "maxSize": 1.2,
+      "powerCurve": 6.0,
+      "maxAngle": 45.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.45,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 2000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.3,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Sun",
+    "semiMajorAxis": 318947200000.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.0483,
+    "argumentOfPeriapsis": 13.42,
+    "direction": 1,
+    "multiplierSOI": 1.5,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

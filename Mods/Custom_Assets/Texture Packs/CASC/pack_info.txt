@@ -1,0 +1,10 @@
+{
+  "DisplayName": "CASC",
+  "Version": "1.0",
+  "Description": "Example pack with game textures",
+  "Author": "Liu Haoxuan",
+  "ShowIcon": false,
+  "Icon": null,
+  "name": "",
+  "hideFlags": 0
+}

@@ -1,0 +1,154 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": -16.6999989
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 10.0
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Light_Gray_Isolation",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "1Capsule",
+      "p": {
+        "x": 10.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 0.1,
+        "y": -0.9,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -15.2
+      },
+      "o": {
+        "x": 0.2,
+        "y": -0.5,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "red",
+        "shape_tex": ""
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": []
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

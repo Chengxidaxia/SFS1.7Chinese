@@ -1,0 +1,131 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 3075,
+    "radiusDifficultyScale": {},
+    "gravity": 0.0172,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 750.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.1,
+      "g": 0.097,
+      "b": 0.092,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "S 2000 (1998 WW31) 1",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Soft_Rocks",
+      "surfaceTextureSize_A": {
+        "x": -20.0,
+        "y": -10.0
+      },
+      "surfaceTexture_B": "Dark_Dust",
+      "surfaceTextureSize_B": {
+        "x": -70.0,
+        "y": -30.0
+      },
+      "terrainTexture_C": "Ice",
+      "terrainTextureSize_C": {
+        "x": -280.0,
+        "y": -130.0
+      },
+      "surfaceLayerSize": 100.0,
+      "minFade": 0.0,
+      "maxFade": 0.3,
+      "shadowIntensity": 3.5,
+      "shadowHeight": 6.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( WW31A.txt, 19320.79481957722, 900)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 19320.79481957722, 900)",
+        "OUTPUT = AddHeightMap( Mountain3.png, 3220.132469929538, 30)",
+        "OUTPUT = AddHeightMap( Craters, 3321.112233794924, 22)",
+        "OUTPUT = AddHeightMap( Perlin, 2415.099352447153, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1932.079481957722, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 1932.079481957722, 9, Curve3)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( WW31A.txt, 38641.58963915445, 1800)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 38641.58963915445, 1800)",
+        "OUTPUT = AddHeightMap( Mountain3.png, 3220.132469929538, 30)",
+        "OUTPUT = AddHeightMap( Craters, 3321.112233794924, 22)",
+        "OUTPUT = AddHeightMap( Perlin, 2415.099352447153, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1932.079481957722, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 1932.079481957722, 9, Curve3)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( WW31A.txt, 386415.8963915445, 18000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 386415.8963915445, 18000)",
+        "OUTPUT = AddHeightMap( Mountain3.png, 3220.132469929538, 30)",
+        "OUTPUT = AddHeightMap( Craters, 3321.112233794924, 200)",
+        "OUTPUT = AddHeightMap( Craters, 3321.112233794924, 20)",
+        "OUTPUT = AddHeightMap( Perlin, 2415.099352447153, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1932.079481957722, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 1932.079481957722, 9, Curve3)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.4,
+      "minSize": 0.1,
+      "maxSize": 1.2,
+      "powerCurve": 4.0,
+      "maxAngle": 60.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.45,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 5000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.2,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "1998 WW31 System",
+    "semiMajorAxis": 654644.193831685463387603405635899926585451848425899381244937048176719286919427987058009633549339922676258295717377200183402434941998195039504940554768892585830463738079148966545007348843813359964286911160363995892302788,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.8193,
+    "argumentOfPeriapsis": 348.49,
+    "direction": 2,
+    "multiplierSOI": 0.1,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

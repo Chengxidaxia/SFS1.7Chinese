@@ -1,0 +1,53 @@
+{
+  "persistentVars": {
+    "windowScale": {
+      "Value": 1.0
+    },
+    "minutesUntilAutosave": 10.0,
+    "allowedAutosaveSlots": 5
+  },
+  "showBuildGui": {
+    "Value": true
+  },
+  "showAdvanced": {
+    "Value": true
+  },
+  "showAdvancedInSeparateWindow": {
+    "Value": true
+  },
+  "horizontalMode": {
+    "Value": true
+  },
+  "showTime": {
+    "Value": true
+  },
+  "showWorldTime": {
+    "Value": true
+  },
+  "alwaysShowTime": {
+    "Value": true
+  },
+  "explosions": true,
+  "morePrecisePercentages": true,
+  "hideTopLeftButtonText": {
+    "Value": false
+  },
+  "darkenDebris": true,
+  "lyUnits": true,
+  "gmUnits": true,
+  "mmUnits": true,
+  "kmsUnits": true,
+  "cUnits": true,
+  "ktUnits": true,
+  "skipBuildNewPrompt": true,
+  "stopTimewarpOnEncounter": true,
+  "moreCameraZoom": true,
+  "moreCameraMove": true,
+  "allowBackgroundProcess": {
+    "Value": false
+  },
+  "allowTimeSlowdown": {
+    "Value": true
+  },
+  "higherPhysicsWarp": true
+}

@@ -1,0 +1,228 @@
+{
+  "Free Cam": {
+    "Settings": {
+      "Lock To Unload Distance": true
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Custom Outlines": {
+    "Settings": {
+      "Disable Outlines": true,
+      "Outline Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Outline Width": 0.1
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Interior View": {
+    "Settings": {},
+    "Visible": true,
+    "Active": false
+  },
+  "Display CoM": {
+    "Settings": {
+      "Dot Radius": 0.25,
+      "Show Force Of Gravity": false,
+      "Force Of Gravity Scale": 1.0,
+      "CoM Color": {
+        "r": 1.0,
+        "g": 0.921568632,
+        "b": 0.0156862754,
+        "a": 1.0
+      },
+      "Selected CoM Color": {
+        "r": 0.0,
+        "g": 1.0,
+        "b": 0.0,
+        "a": 1.0
+      }
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Thrust Forces": {
+    "Settings": {
+      "Show Individual Forces": true,
+      "Show Net Force": true,
+      "Dot Radius": 0.25,
+      "Individual Force Scale": -0.5,
+      "Net Force Scale": 1.0,
+      "Individual Force Color": {
+        "r": 1.0,
+        "g": 0.6470588,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "Net Force Color": {
+        "r": 1.0,
+        "g": 0.3882353,
+        "b": 0.2784314,
+        "a": 1.0
+      },
+      "Selected Force Color": {
+        "r": 0.1803922,
+        "g": 0.5450981,
+        "b": 0.3411765,
+        "a": 1.0
+      }
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Water Forces": {
+    "Settings": {
+      "Show Net Force": true,
+      "Dot Radius": 0.25,
+      "Buoyant Force Scale": 1.0,
+      "Drag Force Scale": 1.0,
+      "Buoyant Force Color": {
+        "r": 0.4980392,
+        "g": 1.0,
+        "b": 0.8313726,
+        "a": 1.0
+      },
+      "Drag Force Color": {
+        "r": 0.1254902,
+        "g": 0.6980392,
+        "b": 0.6666667,
+        "a": 1.0
+      }
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Engine Heat": {
+    "Settings": {
+      "Border Color": {
+        "r": 1.0,
+        "g": 0.6470588,
+        "b": 0.0,
+        "a": 1.0
+      }
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Aero Overlay": {
+    "Settings": {
+      "Show Drag Force Line": true,
+      "Drag Force Line Scale": 1.0,
+      "Show Exposed Surfaces": true,
+      "Show All Surfaces": false,
+      "Include Parachute Drag": true,
+      "Drag Force Line Color": {
+        "r": 1.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "Exposed Surfaces Color": {
+        "r": 1.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "All Surfaces Color": {
+        "r": 0.5450981,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      }
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Docking Ports": {
+    "Settings": {
+      "Positive Color": {
+        "r": 0.0,
+        "g": 1.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "Negative Color": {
+        "r": 1.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "Inactive Color": {
+        "r": 1.0,
+        "g": 0.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Range Circle Detail": 50.0,
+      "Force Line Scale": 1.0
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Load Distances": {
+    "Settings": {
+      "Load Color": {
+        "r": 0.0,
+        "g": 1.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "Unload Color": {
+        "r": 1.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "Show In Map": true
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Part Colliders": {
+    "Settings": {
+      "Collider Color": {
+        "r": 0.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Terrain Only Collider Color": {
+        "r": 0.1176471,
+        "g": 0.5647059,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Terrain Colliders": {
+    "Settings": {
+      "Collider Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    "Visible": true,
+    "Active": false
+  },
+  "Despawn Hitbox": {
+    "Settings": {
+      "Despawn Hitbox Color": {
+        "r": 1.0,
+        "g": 0.921568632,
+        "b": 0.0156862754,
+        "a": 1.0
+      }
+    },
+    "Visible": true,
+    "Active": false
+  }
+}

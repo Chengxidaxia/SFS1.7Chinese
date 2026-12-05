@@ -1,0 +1,18 @@
+{
+  "WindowWidth": 320,
+  "WindowHeight": 620,
+  "WindowScale": 1.0,
+  "WindowMinimized": true,
+  "ShowStat_Current": false,
+  "ShowStat_Total": true,
+  "SimulationFrequency": 1000,
+  "MinimizeEmptyStages": false,
+  "ShowReadout_DeltaV": true,
+  "ShowReadout_BurnTime": true,
+  "ShowReadout_Thrust": false,
+  "ShowReadout_Acceleration": true,
+  "ShowReadout_GForce": false,
+  "ShowReadout_Isp": true,
+  "ShowReadout_InitialMass": true,
+  "ShowReadout_FinalMass": true
+}

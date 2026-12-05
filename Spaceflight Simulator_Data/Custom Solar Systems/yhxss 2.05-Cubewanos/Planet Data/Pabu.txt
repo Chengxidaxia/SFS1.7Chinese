@@ -1,0 +1,132 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 2575,
+    "radiusDifficultyScale": {},
+    "gravity": 0.0316756,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 800.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.24,
+      "g": 0.2236,
+      "b": 0.2078,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "Pabu",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Soft_Rocks",
+      "surfaceTextureSize_A": {
+        "x": -18.0,
+        "y": -5.0
+      },
+      "surfaceTexture_B": "Hard_Rocks",
+      "surfaceTextureSize_B": {
+        "x": -40.0,
+        "y": -20.0
+      },
+      "terrainTexture_C": "Hard_Rocks",
+      "terrainTextureSize_C": {
+        "x": -100.0,
+        "y": -100.0
+      },
+      "surfaceLayerSize": 0.0,
+      "minFade": 0.0,
+      "maxFade": 0.7,
+      "shadowIntensity": 4.0,
+      "shadowHeight": 8.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( Pabu.txt, 16179.20216598743, 700)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 1, 700)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 2022.400270748429, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1797.689129554159, 10)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 1470.836560544312, 6, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 1348.266847165619, 5)",
+        "OUTPUT = AddHeightMap( Craters, 647.1680866394974, 2)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( Pabu.txt, 32358.404331974870, 1400)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 1, 1400)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 2022.400270748429, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1797.689129554159, 10)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 1470.836560544312, 6, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 1348.266847165619, 5)",
+        "OUTPUT = AddHeightMap( Craters, 647.1680866394974, 2)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( Pabu.txt, 323584.04331974870, 14000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 1, 1400)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 20224.00270748429, 200)",
+        "OUTPUT = AddHeightMap( Craters, 17976.89129554159, 100)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 2022.400270748429, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1797.689129554159, 10)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 1470.836560544312, 6, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 1348.266847165619, 5)",
+        "OUTPUT = AddHeightMap( Craters, 647.1680866394974, 2)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.2,
+      "minSize": 0.4,
+      "maxSize": 1.5,
+      "powerCurve": 4.5,
+      "maxAngle": 40.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 2500.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.4,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Borasisi-Pabu",
+    "semiMajorAxis": 166406.705844152329162404545948630830907024427229860968775807286416008504911781501888484530943260598938293,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.47,
+    "argumentOfPeriapsis": 238.85,
+    "direction": 3,
+    "multiplierSOI": 0.8,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

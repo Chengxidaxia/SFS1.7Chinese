@@ -1,0 +1,122 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 1700,
+    "radiusDifficultyScale": {},
+    "gravity": 0.00895,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 500.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.1663,
+      "g": 0.15,
+      "b": 0.1337,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "Zoe",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Soft_Rocks",
+      "surfaceTextureSize_A": {
+        "x": 25.0,
+        "y": 15.0
+      },
+      "surfaceTexture_B": "Hard_Rocks",
+      "surfaceTextureSize_B": {
+        "x": -40.0,
+        "y": -10.0
+      },
+      "terrainTexture_C": "Limestone",
+      "terrainTextureSize_C": {
+        "x": 60.0,
+        "y": 20.0
+      },
+      "surfaceLayerSize": 120.0,
+      "minFade": 0.0,
+      "maxFade": 0.8,
+      "shadowIntensity": 2.0,
+      "shadowHeight": 5.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( Zoe.txt, 10681.41502220529, 1200)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 10681.41502220529, 1200)",
+        "OUTPUT = AddHeightMap( Perlin, 2136.283004441059, 10)",
+        "OUTPUT = AddHeightMap( Craters, 1186.823891356144, 9)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( Zoe.txt, 21362.83004441059, 2400)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 21362.83004441059, 2400)",
+        "OUTPUT = AddHeightMap( Perlin, 2136.283004441059, 10)",
+        "OUTPUT = AddHeightMap( Craters, 1186.823891356144, 9)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( Zoe.txt, 213628.3004441059, 24000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 213628.3004441059, 24000)",
+        "OUTPUT = AddHeightMap( Craters, 21362.83004441059, 150)",
+        "OUTPUT = AddHeightMap( Perlin, 2136.283004441059, 10)",
+        "OUTPUT = AddHeightMap( Craters, 1186.823891356144, 9)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.2,
+      "minSize": 0.2,
+      "maxSize": 0.5,
+      "powerCurve": 2.0,
+      "maxAngle": 45.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 3000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.35,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Logos-Zoe",
+    "semiMajorAxis": 230173.152535388923838997317694484697756766532545478686422201435464656393315511780124663910923022038768325540443791692596007160685232149080330301601458509759809450150391553346627124310335482388930217269927868039292880466253678978204090978383947161239554901843771333278598064007894455502532389762291153236007386778366620227295507652375524866159413156386967754990118052947444889,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.5463,
+    "argumentOfPeriapsis": 223.8,
+    "direction": -2,
+    "multiplierSOI": 0.35,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

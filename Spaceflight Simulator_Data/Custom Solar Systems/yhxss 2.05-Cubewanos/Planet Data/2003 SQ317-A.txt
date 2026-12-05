@@ -1,0 +1,130 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 1875,
+    "radiusDifficultyScale": {},
+    "gravity": 0.0196,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 200.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.5,
+      "g": 0.5,
+      "b": 0.5,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "2003 SQ317A",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Hard_Rocks",
+      "surfaceTextureSize_A": {
+        "x": -35.0,
+        "y": -20.0
+      },
+      "surfaceTexture_B": "Hard_Rocks",
+      "surfaceTextureSize_B": {
+        "x": 80.0,
+        "y": 35.0
+      },
+      "terrainTexture_C": "Ice",
+      "terrainTextureSize_C": {
+        "x": -150.0,
+        "y": -70.0
+      },
+      "surfaceLayerSize": 250.0,
+      "minFade": 0.0,
+      "maxFade": 0.8,
+      "shadowIntensity": 4.5,
+      "shadowHeight": 3.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( SQ317A.txt, 11780.97245096172, 184)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 11780.97245096172, 184)",
+        "OUTPUT = AddHeightMap( Manycraters2.png, 11780.97245096172, 50)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 11780.97245096172, 50)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 2356.194490192344, 10)",
+        "OUTPUT = AddHeightMap( Craters, 1472.621556370215, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1178.097245096172, 5)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( SQ317A.txt, 23561.94490192344, 368)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 23561.94490192344, 368)",
+        "OUTPUT = AddHeightMap( Manycraters2.png, 23561.94490192344, 100)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 23561.94490192344, 100)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 4712.388980384689, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1472.621556370215, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1178.097245096172, 5)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( SQ317A.txt, 235619.4490192344, 3680)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 235619.4490192344, 3680)",
+        "OUTPUT = AddHeightMap( Manycraters2.png, 23561.94490192344, 100)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 23561.94490192344, 100)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 4712.388980384689, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1472.621556370215, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1178.097245096172, 5)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.3,
+      "minSize": 0.2,
+      "maxSize": 0.9,
+      "powerCurve": 4.0,
+      "maxAngle": 45.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 10000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.3,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "2003 SQ317 System",
+    "semiMajorAxis": 2050.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.0,
+    "argumentOfPeriapsis": 0.0,
+    "direction": 1,
+    "multiplierSOI": 0.48,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

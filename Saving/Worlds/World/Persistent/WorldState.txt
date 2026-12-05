@@ -1,0 +1,1 @@
+{"worldTime":1000000.0,"timewarpPhase":0,"mapView":false,"mapPosition":{"x":365.06887835418189,"y":315025.98846945004,"z":30000.0},"mapAddress":"null","targetAddress":"null","playerAddress":"null","cameraDistance":35.0}

@@ -1,0 +1,42 @@
+{
+  "hideUI": {
+    "ctrl": false,
+    "key": 0
+  },
+  "toggleWindowed": {
+    "ctrl": false,
+    "key": 0
+  },
+  "toggleSymmetry": {
+    "ctrl": false,
+    "key": 0
+  },
+  "toggleInterior": {
+    "ctrl": false,
+    "key": 0
+  },
+  "launch": {
+    "ctrl": false,
+    "key": 0
+  },
+  "openCategories": {
+    "ctrl": false,
+    "key": 0
+  },
+  "stopTimewarp": {
+    "ctrl": false,
+    "key": 0
+  },
+  "toggleTorque": {
+    "ctrl": false,
+    "key": 0
+  },
+  "throttle01": {
+    "ctrl": false,
+    "key": 0
+  },
+  "hoverMode": {
+    "ctrl": false,
+    "key": 0
+  }
+}

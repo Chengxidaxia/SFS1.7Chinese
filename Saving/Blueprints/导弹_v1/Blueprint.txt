@@ -1,0 +1,399 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "RA LES",
+      "p": {
+        "x": 10.0,
+        "y": -19.9999981
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.00179122E-05
+      },
+      "t": "-Infinity",
+      "N": {
+        "fuel_percent": 5.0,
+        "sequence": 0.0
+      },
+      "B": {
+        "auto_detach": true,
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -15.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 16.0,
+        "z": 180.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 0.5,
+        "width": 0.5,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 2.0,
+        "y": 2.0,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width": 1.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Small Probe",
+      "p": {
+        "x": 10.25,
+        "y": -17.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 1.0
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 2.0,
+        "y": -2.0,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width": 1.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "RA LES",
+      "p": {
+        "x": 10.0,
+        "y": -19.9999981
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 1.00179122E-05
+      },
+      "t": "-Infinity",
+      "N": {
+        "fuel_percent": 5.0,
+        "sequence": 0.0
+      },
+      "B": {
+        "auto_detach": true,
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 0.125,
+        "y": 0.125,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 0.125,
+        "y": -0.125,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 0.125,
+        "y": -0.125,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 0.125,
+        "y": 0.125,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 0.125,
+        "y": -0.125,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 0.125,
+        "y": 0.125,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 0.125,
+        "y": -0.125,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -13.5
+      },
+      "o": {
+        "x": 0.125,
+        "y": 0.125,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 16.0,
+        "width": 16.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Grid Fin",
+      "p": {
+        "x": 10.0,
+        "y": -17.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 180.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "rotate": 0.0,
+        "time_state": 0.0,
+        "target_state": 0.0
+      }
+    },
+    {
+      "n": "Grid Fin",
+      "p": {
+        "x": 10.0,
+        "y": -17.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 180.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "rotate": 0.0,
+        "time_state": 0.0,
+        "target_state": 0.0
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        5,
+        0,
+        15,
+        14
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

@@ -1,0 +1,10 @@
+{
+  "DisplayName": "Orange",
+  "Version": "1.0",
+  "Description": "Orange TV",
+  "Author": "CXDX城西大侠",
+  "ShowIcon": false,
+  "Icon": null,
+  "name": "",
+  "hideFlags": 0
+}

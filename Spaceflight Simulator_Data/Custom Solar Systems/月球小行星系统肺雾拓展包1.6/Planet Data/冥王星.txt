@@ -1,0 +1,148 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 70.0,
+    "gravity": 6.32,
+    "timewarpHeight": 50.0,
+    "mapColor": {
+      "r": 0.57,
+      "g": 0.51,
+      "b": 0.38,
+      "a": 1.0
+    }
+  },
+  "ATMOSPHERE_PHYSICS_DATA": {
+    "height": 20.0,
+    "density": 0.005,
+    "curve": 10.0,
+    "curveScale": {},
+    "parachuteMultiplier": 1.0,
+    "upperAtmosphere": 0.333,
+    "heightDifficultyScale": {},
+    "shockwaveIntensity": 1.0,
+    "minHeatingVelocityMultiplier": 1.0
+  },
+  "ATMOSPHERE_VISUALS_DATA": {
+    "GRADIENT": {
+      "positionZ": 20,
+      "height": 36.0,
+      "texture": "褐色气"
+    },
+    "CLOUDS": {
+      "texture": "Earth_Clouds",
+      "startHeight": 1200.0,
+      "width": 40845.87,
+      "height": 36000.0,
+      "alpha": 0.1,
+      "velocity": 2.0
+    },
+    "FOG": {
+      "keys": [
+        {
+          "color": {
+            "r": 0.461872876,
+            "g": 0.463235319,
+            "b": 0.3644572,
+            "a": 0.09803922
+          },
+          "distance": 500.0
+        },
+        {
+          "color": {
+            "r": 0.647058845,
+            "g": 0.848739564,
+            "b": 0.891,
+            "a": 0.117647059
+          },
+          "distance": 3000.0
+        },
+        {
+          "color": {
+            "r": 0.647058845,
+            "g": 0.848739564,
+            "b": 1.0,
+            "a": 0.416
+          },
+          "distance": 30000.0
+        }
+      ]
+    }
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "冥王星",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Ice",
+      "surfaceTextureSize_A": {
+        "x": 70.0,
+        "y": 25.0
+      },
+      "surfaceTexture_B": "Ice",
+      "surfaceTextureSize_B": {
+        "x": 70.0,
+        "y": 25.0
+      },
+      "terrainTexture_C": "Ice",
+      "terrainTextureSize_C": {
+        "x": 1200.0,
+        "y": 400.0
+      },
+      "surfaceLayerSize": 60.0,
+      "minFade": 0.0,
+      "maxFade": 0.6,
+      "shadowIntensity": 4.0,
+      "shadowHeight": 2.0
+    },
+    "terrainFormula": [
+      "OUTPUT = AddHeightMap( Perlin,1675.51608191456, 0, Pow3)",
+      "OUTPUT = AddHeightMap( Perlin,4243.19007757582, 0, Pow3)",
+      "OUTPUT = AddHeightMap( Perlin,13069.0254389335, 0, Pow3)",
+      "OUTPUT = AddHeightMap( Perlin,1089.08545324446, 0, Pow3)"
+    ],
+    "textureFormula": [],
+    "verticeSize": 2.0
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 500.0,
+        "shadowIntensity": 1.4,
+        "starIntensity": 1.0,
+        "hueShift": 5.0,
+        "saturation": 1.0,
+        "contrast": 1.05,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 15000.0,
+        "shadowIntensity": 1.65,
+        "starIntensity": 1.0,
+        "hueShift": 5.0,
+        "saturation": 1.0,
+        "contrast": 1.025,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "小太阳",
+    "semiMajorAxis": 27000,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.0,
+    "argumentOfPeriapsis": 0.0,
+    "direction": 1,
+    "multiplierSOI": 1.0,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  }
+}

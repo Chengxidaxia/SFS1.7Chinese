@@ -1,0 +1,104 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 200,
+    "radiusDifficultyScale": {},
+    "gravity": 252.744,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 0.0,
+    "velocityArrowsHeight": 0.0,
+    "mapColor": {
+      "r": 0.24,
+      "g": 0.2236,
+      "b": 0.2078,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": false
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "None",
+      "planetTextureCutout": 0.00995,
+      "surfaceTexture_A": "Ice",
+      "surfaceTextureSize_A": {
+        "x": -1.0,
+        "y": -1.0
+      },
+      "surfaceTexture_B": "Ice",
+      "surfaceTextureSize_B": {
+        "x": -1.0,
+        "y": -1.0
+      },
+      "terrainTexture_C": "Ice",
+      "terrainTextureSize_C": {
+        "x": -1.0,
+        "y": -1.0
+      },
+      "surfaceLayerSize": 60.0,
+      "minFade": 0.0,
+      "maxFade": 0.0,
+      "shadowIntensity": 0.0,
+      "shadowHeight": 0.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( Nothing.txt, 1, 200)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( Nothing.txt, 1, 400)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( Nothing.txt, 1, 4000)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 10.0,
+    "collider": false,
+    "flatZones": []
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 2000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 8000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.4,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Sun",
+    "semiMajorAxis": 329697300100.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.0881,
+    "argumentOfPeriapsis": 202.29,
+    "direction": 1,
+    "multiplierSOI": 1.5,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": false,
+    "Takeoff": true,
+    "Atmosphere": false,
+    "Orbit": true,
+    "Crash": false
+  },
+  "LANDMARKS": []
+}

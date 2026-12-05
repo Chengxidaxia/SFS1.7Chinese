@@ -1,0 +1,791 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Command Module",
+      "p": {
+        "x": 0.0,
+        "y": 43.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "T": {
+        "color_tex": "Command_Tex_White",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Apollo Heat Shield",
+      "p": {
+        "x": 0.0,
+        "y": 43.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      }
+    },
+    {
+      "n": "Service Module Decoupler",
+      "p": {
+        "x": 0.0,
+        "y": 42.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 4.0,
+        "width_b": 4.0,
+        "height": 0.55500185489654541,
+        "height_max": 0.555,
+        "force_percent": 1.0
+      },
+      "T": {
+        "color_tex": "SaturnWhite",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Service Module RCS",
+      "p": {
+        "x": 0.0,
+        "y": 41.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "Service Module",
+      "p": {
+        "x": 0.0,
+        "y": 38.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width_a": 4.0,
+        "width_b": 4.0,
+        "height": 3.8,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "Service_Tank_Tex_Apollo6",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Instrument Unit",
+      "p": {
+        "x": 0.0,
+        "y": 28.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 6.5
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IVB Fuel Tank Series 500",
+      "p": {
+        "x": 0.0,
+        "y": 19.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "height": 10.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IVB Engine Mount Series 500",
+      "p": {
+        "x": 0.0,
+        "y": 15.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 5.0,
+        "width_a": 1.0,
+        "width_b": 5.0,
+        "height": 2.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IVB Ullage Motor",
+      "p": {
+        "x": 2.995,
+        "y": 18.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "height": 2.5,
+        "fuel_percent": 1.0,
+        "force_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "S-IVB Ullage Motor",
+      "p": {
+        "x": -2.995,
+        "y": 18.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "height": 2.5,
+        "fuel_percent": 1.0,
+        "force_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "Rocketdyne J-2",
+      "p": {
+        "x": 0.0,
+        "y": 15.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      },
+      "T": {
+        "color_tex": "SaturnWhite",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IVB Aft Interstage",
+      "p": {
+        "x": 0.0,
+        "y": 11.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 9.6,
+        "width_a": 9.6,
+        "width_b": 6.1,
+        "height": 5.5,
+        "force_percent": 0.5,
+        "Cover": 0.0,
+        "Cover_Target": 0.0
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "S-IVB_Aft",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-II Fuel Tank",
+      "p": {
+        "x": 0.0,
+        "y": -5.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 10.0,
+        "width_a": 10.0,
+        "width_b": 10.0,
+        "height": 17.0,
+        "fuel_percent": 1.0,
+        "insul": 0.0,
+        "insul_targ": 0.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-II Engine Mount",
+      "p": {
+        "x": 0.0,
+        "y": -9.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "height": 2.25,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-II Aft Interstage",
+      "p": {
+        "x": 0.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 9.6,
+        "width_a": 9.6,
+        "width_b": 9.6,
+        "height": 5.5,
+        "force_percent": 0.5
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Rocketdyne J-2",
+      "p": {
+        "x": -2.5,
+        "y": -9.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Rocketdyne J-2",
+      "p": {
+        "x": 0.0,
+        "y": -9.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Rocketdyne J-2",
+      "p": {
+        "x": 2.5,
+        "y": -9.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IC Fuel Tank",
+      "p": {
+        "x": 0.0,
+        "y": -42.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 10.0,
+        "width_a": 10.0,
+        "width_b": 10.0,
+        "height": 29.5,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IC Thrust Structure",
+      "p": {
+        "x": 0.0,
+        "y": -48.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 10.0,
+        "height": 6.0,
+        "extra": 0.4,
+        "fuel_percent": 1.0,
+        "tip_state": 0.0,
+        "tip_time": 0.0
+      },
+      "B": {
+        "primed": false
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Rocketdyne F-1",
+      "p": {
+        "x": -4.5,
+        "y": -48.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "fronttime": 0.0,
+        "frontstate": 0.0,
+        "batting": 1.0,
+        "battingstate": 1.0
+      },
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Rocketdyne F-1",
+      "p": {
+        "x": 4.5,
+        "y": -48.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "fronttime": 0.0,
+        "frontstate": 0.0,
+        "batting": 1.0,
+        "battingstate": 1.0
+      },
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Rocketdyne F-1",
+      "p": {
+        "x": 0.0,
+        "y": -48.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "fronttime": 1.0,
+        "frontstate": 1.0,
+        "batting": 1.0,
+        "battingstate": 1.0
+      },
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Interstage Ullage Motor",
+      "p": {
+        "x": -5.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 0.5,
+        "height": 2.5,
+        "fuel_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "Interstage Ullage Motor",
+      "p": {
+        "x": 5.0,
+        "y": -13.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 0.5,
+        "height": 2.5,
+        "fuel_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "Apollo Parachute",
+      "p": {
+        "x": 0.0,
+        "y": 44.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "deploy_state": 0.0,
+        "animation_state": 0.0
+      }
+    },
+    {
+      "n": "Apollo Parachute",
+      "p": {
+        "x": 0.0,
+        "y": 44.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "deploy_state": 0.0,
+        "animation_state": 0.0
+      }
+    },
+    {
+      "n": "Forward Heat Shield",
+      "p": {
+        "x": 0.0,
+        "y": 44.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "force_percent": 0.5,
+        "cone": 1.0,
+        "cone_target": 1.0
+      },
+      "T": {
+        "color_tex": "SaturnWhite",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "LES",
+      "p": {
+        "x": 0.0,
+        "y": 47.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 0.6,
+        "height": 6.1,
+        "fuel_percent": 1.0,
+        "fuel_percent2": 1.0,
+        "LES_state": 0.0,
+        "mass2": 0.99999997764825821
+      },
+      "B": {
+        "primed": false,
+        "primed2": false
+      }
+    },
+    {
+      "n": "SPS",
+      "p": {
+        "x": 0.0,
+        "y": 38.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "HGA": 0.0,
+        "HGA_State": 0.0
+      },
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "LTA",
+      "p": {
+        "x": 0.0,
+        "y": 30.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "SLA Hinged",
+      "p": {
+        "x": 0.0,
+        "y": 32.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 3.6,
+        "width_a": 5.5,
+        "width_b": 3.6,
+        "height": 6.5,
+        "force_percent": 0.5,
+        "state": 0.0,
+        "time": 0.0,
+        "stage": 0.0
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": false
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "stageId": 2,
+      "partIndexes": [
+        14,
+        24,
+        23,
+        19
+      ]
+    },
+    {
+      "stageId": 3,
+      "partIndexes": [
+        15,
+        16,
+        17,
+        14
+      ]
+    },
+    {
+      "stageId": 4,
+      "partIndexes": [
+        28
+      ]
+    },
+    {
+      "stageId": 5,
+      "partIndexes": [
+        11,
+        9,
+        8
+      ]
+    },
+    {
+      "stageId": 6,
+      "partIndexes": [
+        9,
+        10,
+        8
+      ]
+    },
+    {
+      "stageId": 7,
+      "partIndexes": [
+        29,
+        31
+      ]
+    },
+    {
+      "stageId": 8,
+      "partIndexes": [
+        27
+      ]
+    },
+    {
+      "stageId": 9,
+      "partIndexes": [
+        25,
+        26
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

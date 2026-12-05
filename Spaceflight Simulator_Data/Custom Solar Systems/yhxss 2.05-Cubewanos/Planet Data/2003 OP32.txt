@@ -1,0 +1,132 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 6850,
+    "radiusDifficultyScale": {},
+    "gravity": 0.02,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 1500.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.52,
+      "g": 0.49,
+      "b": 0.48,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "2003 OP32",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Hard_Rocks",
+      "surfaceTextureSize_A": {
+        "x": 30.0,
+        "y": 20.0
+      },
+      "surfaceTexture_B": "Circles",
+      "surfaceTextureSize_B": {
+        "x": -50.0,
+        "y": -10.0
+      },
+      "terrainTexture_C": "Ice",
+      "terrainTextureSize_C": {
+        "x": 200.0,
+        "y": 100.0
+      },
+      "surfaceLayerSize": 180.0,
+      "minFade": 0.0,
+      "maxFade": 0.4,
+      "shadowIntensity": 4.0,
+      "shadowHeight": 5.5
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( OP32.txt, 43039.81935418016, 1200)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 43039.81935418016, 1200)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 14346.60645139338, 70)",
+        "OUTPUT = AddHeightMap( Craters, 4782.202150464463, 20)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 6148.545622025738, 30, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 2151.990967709008, 10)",
+        "OUTPUT = AddHeightMap( Mountain.png, 2391.101075232231, 12)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( OP32.txt, 86079.63870836033, 2400)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 86079.63870836033, 2400)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 14346.60645139338, 70)",
+        "OUTPUT = AddHeightMap( Craters, 4782.202150464463, 20)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 6148.545622025738, 30, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 2151.990967709008, 10)",
+        "OUTPUT = AddHeightMap( Mountain.png, 2391.101075232231, 12)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( OP32.txt, 860796.3870836033, 24000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 860796.3870836033, 24000)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 143466.0645139338, 700)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 14346.60645139338, 70)",
+        "OUTPUT = AddHeightMap( Craters, 47822.02150464463, 200)",
+        "OUTPUT = AddHeightMap( Craters, 4782.202150464463, 20)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 6148.545622025738, 30, Pow3)",
+        "OUTPUT = AddHeightMap( Craters, 2151.990967709008, 10)",
+        "OUTPUT = AddHeightMap( Mountain.png, 2391.101075232231, 12)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.5,
+      "minSize": 0.3,
+      "maxSize": 1.0,
+      "powerCurve": 15.0,
+      "maxAngle": 40.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.45,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 4000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.45,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Sun",
+    "semiMajorAxis": 324931200000.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.1043,
+    "argumentOfPeriapsis": 71.94,
+    "direction": 1,
+    "multiplierSOI": 1.5,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

@@ -1,0 +1,385 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Nuke",
+      "p": {
+        "x": 10.0,
+        "y": 8.0
+      },
+      "o": {
+        "x": 0.5,
+        "y": 0.6,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "time": 0.0,
+        "AMBATUKAM": 100.0,
+        "fatass": 100.0,
+        "tit": 0.0
+      },
+      "T": {
+        "colour_tex": "blue",
+        "colour_shape": "_"
+      }
+    },
+    {
+      "n": "Probe",
+      "p": {
+        "x": 10.0,
+        "y": 7.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -1.0,
+        "z": -180.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 1.0
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "Orange2",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Wheel Medium",
+      "p": {
+        "x": 10.0,
+        "y": 8.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "wheel_on": false
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": 9.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.2,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": 9.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": -1.2,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 4.0,
+        "width": 4.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Grid Fin",
+      "p": {
+        "x": 10.0,
+        "y": 7.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "rotate": 0.0,
+        "time_state": 0.0,
+        "target_state": 0.0
+      }
+    },
+    {
+      "n": "Grid Fin",
+      "p": {
+        "x": 10.0,
+        "y": 7.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "rotate": 0.0,
+        "time_state": 0.0,
+        "target_state": 0.0
+      }
+    },
+    {
+      "n": "Cone",
+      "p": {
+        "x": 10.0,
+        "y": 7.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "size": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Small Fairing Cone",
+      "p": {
+        "x": 10.0,
+        "y": 10.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width": 1.0,
+        "height": 1.0,
+        "force_percent": 5.8000001907348633
+      },
+      "B": {
+        "detach_edge": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shade_tex": "_"
+      }
+    },
+    {
+      "n": "Separator",
+      "p": {
+        "x": 10.0,
+        "y": 5.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "width_b": 1.0,
+        "height": 1.5,
+        "height_max": 4.0,
+        "force_percent": 0.5
+      },
+      "T": {
+        "color_tex": ""
+      }
+    },
+    {
+      "n": "Small Fairing",
+      "p": {
+        "x": 10.0,
+        "y": 5.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 5.0,
+        "force_percent": 1.0
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 1.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width_a": 2.0,
+        "width_b": 2.0,
+        "height": 4.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": -2.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width_a": 2.0,
+        "width_b": 2.0,
+        "height": 3.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Placeholder ION",
+      "p": {
+        "x": 9.5,
+        "y": 5.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 40.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": true
+      }
+    },
+    {
+      "n": "Placeholder ION",
+      "p": {
+        "x": 10.5,
+        "y": 5.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 40.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": true
+      }
+    },
+    {
+      "n": "Placeholder ION",
+      "p": {
+        "x": 9.0,
+        "y": 5.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 40.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": true
+      }
+    },
+    {
+      "n": "Placeholder ION",
+      "p": {
+        "x": 11.0,
+        "y": 5.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 40.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": true
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        5,
+        6
+      ]
+    },
+    {
+      "stageId": 2,
+      "partIndexes": [
+        0
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

@@ -1,0 +1,9 @@
+{
+  "includeDefaultPlanets": false,
+  "includeDefaultHeightmaps": true,
+  "includeDefaultTextures": true,
+  "hideStarsInAtmosphere": true,
+  "authorName": "SFS-Mars",
+  "version": "v1.0",
+  "description": "当星球比火箭还小时 会发生啥事呢"
+}

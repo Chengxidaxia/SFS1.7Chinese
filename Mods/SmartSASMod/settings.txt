@@ -1,0 +1,9 @@
+{
+  "WindowScale": 1.0,
+  "ProgradeMinimumSpeed": 3.0,
+  "LargeOffsetButtons": true,
+  "UseManeuvers": true,
+  "OffsetSmall": 1.0,
+  "OffsetMedium": 10.0,
+  "OffsetLarge": 90.0
+}

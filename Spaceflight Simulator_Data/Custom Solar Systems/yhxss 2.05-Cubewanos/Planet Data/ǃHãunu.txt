@@ -1,0 +1,125 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 2625,
+    "radiusDifficultyScale": {},
+    "gravity": 0.02156,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 1200.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.164,
+      "g": 0.153,
+      "b": 0.129,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "Haunu",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Soft_Rocks",
+      "surfaceTextureSize_A": {
+        "x": 40.0,
+        "y": 15.0
+      },
+      "surfaceTexture_B": "Hard_Rocks",
+      "surfaceTextureSize_B": {
+        "x": 60.0,
+        "y": 25.0
+      },
+      "terrainTexture_C": "Circles",
+      "terrainTextureSize_C": {
+        "x": 250.0,
+        "y": 90.0
+      },
+      "surfaceLayerSize": 150.0,
+      "minFade": 0.0,
+      "maxFade": 1.0,
+      "shadowIntensity": 3.5,
+      "shadowHeight": 5.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( Haunu.txt, 16493.36143134641, 672)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 16493.36143134641, 672)",
+        "OUTPUT = AddHeightMap( Craters, 1832.595714594046, 10)",
+        "OUTPUT = AddHeightMap( Mountain.png, 3298.672286269282, 20)",
+        "OUTPUT = AddHeightMap( Craters, 4123.340357836603, 36)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( Haunu.txt, 32986.72286269282, 1344)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 32986.72286269282, 1344)",
+        "OUTPUT = AddHeightMap( Craters, 1832.595714594046, 10)",
+        "OUTPUT = AddHeightMap( Mountain.png, 3298.672286269282, 20)",
+        "OUTPUT = AddHeightMap( Craters, 4123.340357836603, 36)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( Haunu.txt, 329867.2286269282, 13440)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 329867.2286269282, 13440)",
+        "OUTPUT = AddHeightMap( Craters, 18325.95714594046, 100)",
+        "OUTPUT = AddHeightMap( Craters, 1832.595714594046, 10)",
+        "OUTPUT = AddHeightMap( Mountain.png, 3298.672286269282, 20)",
+        "OUTPUT = AddHeightMap( Craters, 4123.340357836603, 36)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.4,
+      "minSize": 0.2,
+      "maxSize": 1.2,
+      "powerCurve": 5.0,
+      "maxAngle": 135.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 4000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.3,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "ǂKá̦gára-ǃHãunu",
+    "semiMajorAxis": 243889.828252835757428649162655962061548107676158764982362042554153462465011329763705310140663716315318936744172150862533186940318155449654522035889651550503496167138447360484745031669414061777925932126225012364387098532546746421437668853843438136899546023939169428199246646695038367351804920677956186859629426748434800198064504393941463618979396201713169221593380399962535542085650989392403238042655476337863669408201042774251468823,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.694,
+    "argumentOfPeriapsis": 183.57,
+    "direction": 3,
+    "multiplierSOI": 0.1,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

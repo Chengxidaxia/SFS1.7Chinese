@@ -1,0 +1,131 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 3200,
+    "radiusDifficultyScale": {},
+    "gravity": 0.0179,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 1000.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.1,
+      "g": 0.0996,
+      "b": 0.0978,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "2001 QW322",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Dust",
+      "surfaceTextureSize_A": {
+        "x": -15.0,
+        "y": -8.0
+      },
+      "surfaceTexture_B": "Dust",
+      "surfaceTextureSize_B": {
+        "x": -50.0,
+        "y": -20.0
+      },
+      "terrainTexture_C": "Dark_Dust",
+      "terrainTextureSize_C": {
+        "x": -200.0,
+        "y": -120.0
+      },
+      "surfaceLayerSize": 80.0,
+      "minFade": 0.0,
+      "maxFade": 0.5,
+      "shadowIntensity": 3.0,
+      "shadowHeight": 6.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( QW322.txt, 20106.19298297467, 800)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 20106.19298297467, 800)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 2872.313283282096, 30)",
+        "OUTPUT = AddHeightMap( Craters, 3351.032163829112, 25)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 2010.619298297467, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1340.412865531645, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 2010.619298297467, 15)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( QW322.txt, 40212.38596594935, 1600)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 40212.38596594935, 1600)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 2872.313283282096, 30)",
+        "OUTPUT = AddHeightMap( Craters, 3351.032163829112, 25)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 2010.619298297467, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1340.412865531645, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 2010.619298297467, 15)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( QW322.txt, 402123.8596594935, 16000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 402123.8596594935, 16000)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 2872.313283282096, 30)",
+        "OUTPUT = AddHeightMap( Craters, 33510.32163829112, 250)",
+        "OUTPUT = AddHeightMap( Craters, 3351.032163829112, 25)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG.png, 2010.619298297467, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1340.412865531645, 8)",
+        "OUTPUT = AddHeightMap( Perlin, 2010.619298297467, 15)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.6,
+      "minSize": 0.1,
+      "maxSize": 1.0,
+      "powerCurve": 7.0,
+      "maxAngle": 45.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.45,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 6000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.2,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "2001 QW322 System",
+    "semiMajorAxis": 5075000.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.046,
+    "argumentOfPeriapsis": 77,
+    "direction": -1,
+    "multiplierSOI": 1.0,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

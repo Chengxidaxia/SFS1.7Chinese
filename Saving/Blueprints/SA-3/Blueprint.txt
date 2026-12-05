@@ -1,0 +1,144 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "H-1",
+      "p": {
+        "x": 1.0,
+        "y": -21.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "H-1",
+      "p": {
+        "x": -1.0,
+        "y": -21.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Gimbal H-1",
+      "p": {
+        "x": -2.5,
+        "y": -21.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Gimbal H-1",
+      "p": {
+        "x": 2.5,
+        "y": -21.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "S-I B1",
+      "p": {
+        "x": 0.0,
+        "y": 0.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 6.5,
+        "width_a": 6.5,
+        "width_b": 6.5,
+        "height": 9.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Boilerplate",
+      "p": {
+        "x": 0.0,
+        "y": 1.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 10.0,
+        "width_a": 10.0,
+        "width_b": 10.0,
+        "height": 17.0,
+        "fuel_percent": 1.0,
+        "inter_greeble": 0.0,
+        "inter_greeble_target": 0.0,
+        "up_motion": 1.0,
+        "up_motion_target": 1.0,
+        "mid_motion": 0.0,
+        "mid_motion_target": 0.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        1,
+        2,
+        3,
+        0
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

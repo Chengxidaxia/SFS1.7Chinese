@@ -1,0 +1,131 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 6000,
+    "radiusDifficultyScale": {},
+    "gravity": 0.0336,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 1000.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.1,
+      "g": 0.098,
+      "b": 0.092,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "Mbabamwanawaresa",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Dark_Dust",
+      "surfaceTextureSize_A": {
+        "x": 20.0,
+        "y": 10.0
+      },
+      "surfaceTexture_B": "Dust",
+      "surfaceTextureSize_B": {
+        "x": 60.0,
+        "y": 20.0
+      },
+      "terrainTexture_C": "Dark_Dust",
+      "terrainTextureSize_C": {
+        "x": 100.0,
+        "y": 40.0
+      },
+      "surfaceLayerSize": 70.0,
+      "minFade": 0.0,
+      "maxFade": 0.6,
+      "shadowIntensity": 3.5,
+      "shadowHeight": 6.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( Mbabamwanawaresa.txt, 37699.11184307751, 1500)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 37699.11184307751, 1500)",
+        "OUTPUT = AddHeightMap( Mountain.png, 4188.790204786390, 50)",
+        "OUTPUT = AddHeightMap( Manycraters.png, 3141.592653589793, 20)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG1.png, 2513.274122871834, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1256.637061435917, 5)",
+        "OUTPUT = AddHeightMap( Perlin, 1884.955592153875, 6)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( Mbabamwanawaresa.txt, 75398.22368615503, 3000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 75398.22368615503, 3000)",
+        "OUTPUT = AddHeightMap( Mountain.png, 4188.790204786390, 50)",
+        "OUTPUT = AddHeightMap( Manycraters.png, 3141.592653589793, 20)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG1.png, 2513.274122871834, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1256.637061435917, 5)",
+        "OUTPUT = AddHeightMap( Perlin, 1884.955592153875, 6)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( Mbabamwanawaresa.txt, 753982.2368615503, 30000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 753982.2368615503, 30000)",
+        "OUTPUT = AddHeightMap( Mountain.png, 41887.90204786390, 500)",
+        "OUTPUT = AddHeightMap( Manycraters.png, 31415.92653589793, 200)",
+        "OUTPUT = AddHeightMap( Manycraters, 3141.592653589793, 20)",
+        "OUTPUT = AddHeightMap( FPUECRKLIINNG1.png, 2513.274122871834, 15)",
+        "OUTPUT = AddHeightMap( Craters, 1256.637061435917, 5)",
+        "OUTPUT = AddHeightMap( Perlin, 1884.955592153875, 6)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.6,
+      "minSize": 0.1,
+      "maxSize": 0.9,
+      "powerCurve": 7.0,
+      "maxAngle": 45.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.45,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 2000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.3,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Sun",
+    "semiMajorAxis": 335702400000.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.1365,
+    "argumentOfPeriapsis": 271.22,
+    "direction": 1,
+    "multiplierSOI": 1.5,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

@@ -1,0 +1,26 @@
+{
+  "WorldReadouts": {
+    "Width": 400,
+    "Height": 700,
+    "Scale": 1.0,
+    "Minimized": false
+  },
+  "BuildReadouts": {
+    "Width": 400,
+    "Height": 700,
+    "Scale": 1.0,
+    "Minimized": false
+  },
+  "WorldFunctions": {
+    "Width": 300,
+    "Height": 500,
+    "Scale": 1.0,
+    "Minimized": false
+  },
+  "BuildFunctions": {
+    "Width": 300,
+    "Height": 500,
+    "Scale": 1.0,
+    "Minimized": false
+  }
+}

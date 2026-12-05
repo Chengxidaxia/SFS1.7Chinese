@@ -1,0 +1,367 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "H-1",
+      "p": {
+        "x": 1.0,
+        "y": -26.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "H-1",
+      "p": {
+        "x": -1.0,
+        "y": -26.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Gimbal H-1",
+      "p": {
+        "x": -2.5,
+        "y": -26.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Gimbal H-1",
+      "p": {
+        "x": 2.5,
+        "y": -26.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "S-I B2",
+      "p": {
+        "x": 0.0,
+        "y": -4.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 6.5,
+        "width_a": 6.5,
+        "width_b": 6.5,
+        "height": 9.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-I Fins",
+      "p": {
+        "x": 0.0,
+        "y": -25.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "S-IV Aft Interstage",
+      "p": {
+        "x": 0.0,
+        "y": -2.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 5.1,
+        "width_a": 5.1,
+        "width_b": 5.1,
+        "height": 4.0,
+        "force_percent": 0.5
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "S-IV_Inter_Roll",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IV Engine Mount",
+      "p": {
+        "x": 0.0,
+        "y": -0.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "SaturnStripes",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "RL10",
+      "p": {
+        "x": 0.0,
+        "y": -0.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "RL10",
+      "p": {
+        "x": -1.0,
+        "y": -0.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "RL10",
+      "p": {
+        "x": 1.0,
+        "y": -0.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "S-IV Ullage Motor",
+      "p": {
+        "x": 2.5,
+        "y": 2.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "height": 2.5,
+        "fuel_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "S-IV Ullage Motor",
+      "p": {
+        "x": -2.5,
+        "y": 2.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "height": 2.5,
+        "fuel_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "S-IV Fuel Tank Series 500",
+      "p": {
+        "x": 0.0,
+        "y": 2.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 5.5,
+        "width_a": 5.5,
+        "width_b": 5.5,
+        "height": 9.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "S-IV_Tank_Black",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IV Instrument Unit",
+      "p": {
+        "x": 0.0,
+        "y": 9.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 4.0
+      },
+      "T": {
+        "color_tex": "SaturnBlack",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Boilerplate Stack",
+      "p": {
+        "x": 0.0,
+        "y": 18.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "LES",
+      "p": {
+        "x": 0.0,
+        "y": 22.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 0.6,
+        "height": 6.1,
+        "fuel_percent": 1.0,
+        "fuel_percent2": 1.0,
+        "LES_state": 0.0,
+        "mass2": 0.99999997764825821
+      },
+      "B": {
+        "primed": false,
+        "primed2": false
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "stageId": 2,
+      "partIndexes": [
+        6,
+        12,
+        11
+      ]
+    },
+    {
+      "stageId": 3,
+      "partIndexes": [
+        16
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": false
+}

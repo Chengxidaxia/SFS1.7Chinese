@@ -1,0 +1,4 @@
+{
+  "soundVolume": 0.25081265,
+  "musicVolume": 0.353642225
+}

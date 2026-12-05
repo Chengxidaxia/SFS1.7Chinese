@@ -1,0 +1,82 @@
+{
+  "PartEditor.MainWindow": {
+    "x": 571.3679,
+    "y": 787.4415
+  },
+  "ANAIS.Panel": {
+    "x": -881.553833,
+    "y": -347.758972
+  },
+  "fsi-info-overload.world-functions": {
+    "x": 1184.83069,
+    "y": 560.7641
+  },
+  "fsi-info-overload.world-info": {
+    "x": 784.3715,
+    "y": 567.3172
+  },
+  "fsi-info-overload.settings": {
+    "x": -697.6493,
+    "y": 450.000031
+  },
+  "fsi-info-overload.build-functions": {
+    "x": 1074.32373,
+    "y": 730.0514
+  },
+  "fsi-info-overload.build-info": {
+    "x": 370.015137,
+    "y": 726.8323
+  },
+  "VU.BuildSettingsWindow": {
+    "x": 730.6665,
+    "y": 244.665649
+  },
+  "VU.AdvancedInfoWindow": {
+    "x": 564.8569,
+    "y": 693.6379
+  },
+  "VU.WorldClockWindow": {
+    "x": 952.693542,
+    "y": 1588.51428
+  },
+  "stagesexpanded": {
+    "x": 681.851563,
+    "y": 785.3049
+  },
+  "actiongroups.Build_PC": {
+    "x": 976.9287,
+    "y": 400.881683
+  },
+  "actiongroups.World_PC": {
+    "x": 1268.479,
+    "y": 639.5297
+  },
+  "stagesexpanded.Build_PC": {
+    "x": 319.285858,
+    "y": 790.361
+  },
+  "stagesexpanded.World_PC": {
+    "x": 526.107544,
+    "y": 665.220154
+  },
+  "fsi-info-overload.readouts.world": {
+    "x": 892.615,
+    "y": 793.272
+  },
+  "fsi-info-overload.functions.world": {
+    "x": 1253.33484,
+    "y": 724.445557
+  },
+  "fsi-info-overload.readouts.build": {
+    "x": 881.481262,
+    "y": 699.263
+  },
+  "fsi-info-overload.functions.build": {
+    "x": 1244.42383,
+    "y": 670.9218
+  },
+  "smartsas": {
+    "x": -553.8234,
+    "y": -20.8568916
+  }
+}

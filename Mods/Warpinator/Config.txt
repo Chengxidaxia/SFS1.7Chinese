@@ -1,0 +1,4 @@
+{
+  "configVersion": "v0.8.4-alpha",
+  "noChangelogs": true
+}

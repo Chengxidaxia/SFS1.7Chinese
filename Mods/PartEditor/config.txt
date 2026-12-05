@@ -1,0 +1,17 @@
+{
+  "windowSize": {
+    "Value": {
+      "x": 350,
+      "y": 450
+    }
+  },
+  "stretchToFit": {
+    "Value": true
+  },
+  "numberChangeStep": {
+    "Value": 0.1
+  },
+  "degreeChangeStep": {
+    "Value": 1.0
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "Close_Menu": {
+    "ctrl": false,
+    "key": 27
+  },
+  "SaveLoad": [
+    {
+      "ctrl": false,
+      "key": 286
+    },
+    {
+      "ctrl": false,
+      "key": 290
+    }
+  ],
+  "Select_All": {
+    "ctrl": true,
+    "key": 97
+  },
+  "CopyPaste": [
+    {
+      "ctrl": true,
+      "key": 99
+    },
+    {
+      "ctrl": true,
+      "key": 118
+    }
+  ],
+  "Duplicate": {
+    "ctrl": true,
+    "key": 100
+  },
+  "Delete": {
+    "ctrl": false,
+    "key": 127
+  },
+  "Undo": {
+    "ctrl": true,
+    "key": 122
+  },
+  "Redo": {
+    "ctrl": true,
+    "key": 121
+  },
+  "Rotate_Part": [
+    {
+      "ctrl": false,
+      "key": 113
+    },
+    {
+      "ctrl": false,
+      "key": 101
+    }
+  ],
+  "Flip_Part": [
+    {
+      "ctrl": false,
+      "key": 119
+    },
+    {
+      "ctrl": false,
+      "key": 97
+    },
+    {
+      "ctrl": false,
+      "key": 115
+    },
+    {
+      "ctrl": false,
+      "key": 100
+    }
+  ],
+  "Toggle_Ignition": {
+    "ctrl": false,
+    "key": 32
+  },
+  "Throttle": [
+    {
+      "ctrl": false,
+      "key": 306
+    },
+    {
+      "ctrl": false,
+      "key": 304
+    }
+  ],
+  "MinMax_Throttle": [
+    {
+      "ctrl": false,
+      "key": 120
+    },
+    {
+      "ctrl": false,
+      "key": 122
+    }
+  ],
+  "Toggle_RCS": {
+    "ctrl": false,
+    "key": 114
+  },
+  "Turn_Rocket": [
+    {
+      "ctrl": false,
+      "key": 113
+    },
+    {
+      "ctrl": false,
+      "key": 101
+    }
+  ],
+  "Move_Rocket_Using_RCS": [
+    {
+      "ctrl": false,
+      "key": 119
+    },
+    {
+      "ctrl": false,
+      "key": 97
+    },
+    {
+      "ctrl": false,
+      "key": 115
+    },
+    {
+      "ctrl": false,
+      "key": 100
+    }
+  ],
+  "Activate_Stage": {
+    "ctrl": false,
+    "key": 13
+  },
+  "Toggle_Map": {
+    "ctrl": false,
+    "key": 109
+  },
+  "Timewarp": [
+    {
+      "ctrl": false,
+      "key": 44
+    },
+    {
+      "ctrl": false,
+      "key": 46
+    }
+  ],
+  "Switch_Rocket": [
+    {
+      "ctrl": false,
+      "key": 91
+    },
+    {
+      "ctrl": false,
+      "key": 93
+    }
+  ],
+  "Toggle_Console": {
+    "ctrl": false,
+    "key": 282
+  }
+}

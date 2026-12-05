@@ -1,0 +1,33 @@
+{
+  "simulationStepSize": 0.05,
+  "simulationIterations": 25000,
+  "simulationType": 0,
+  "trajectoryColor": {
+    "r": 1.0,
+    "g": 0.921568632,
+    "b": 0.0156862754,
+    "a": 1.0
+  },
+  "heatingColorLow": {
+    "r": 1.0,
+    "g": 0.6143791,
+    "b": 0.0104575166,
+    "a": 1.0
+  },
+  "heatingColorMid": {
+    "r": 1.0,
+    "g": 0.307189524,
+    "b": 0.00522875832,
+    "a": 1.0
+  },
+  "heatingColorHigh": {
+    "r": 1.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "realMaxTemperature": true,
+  "trajectoryDashedLine": true,
+  "showEscapeOrbit": true,
+  "glidingHeatshieldsForces": true
+}

@@ -1,0 +1,323 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "S-IB",
+      "p": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 6.5,
+        "width_a": 6.5,
+        "width_b": 6.5,
+        "height": 9.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "H-1",
+      "p": {
+        "x": -1.0,
+        "y": -23.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Gimbal H-1",
+      "p": {
+        "x": -2.5,
+        "y": -23.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "Gimbal H-1",
+      "p": {
+        "x": 2.5,
+        "y": -23.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "H-1",
+      "p": {
+        "x": 1.0,
+        "y": -23.0
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      }
+    },
+    {
+      "n": "S-IB Fins",
+      "p": {
+        "x": 0.0,
+        "y": -22.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    },
+    {
+      "n": "S-IVB Engine Mount Series 200",
+      "p": {
+        "x": 0.0,
+        "y": 3.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 5.0,
+        "width_a": 1.0,
+        "width_b": 5.0,
+        "height": 2.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Rocketdyne J-2",
+      "p": {
+        "x": 0.0,
+        "y": 3.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "B": {
+        "engine_on": false,
+        "heat_on__for_creative_use": true
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IVB Ullage Motor",
+      "p": {
+        "x": 2.995,
+        "y": 6.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "height": 2.5,
+        "fuel_percent": 1.0,
+        "force_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "S-IVB Ullage Motor",
+      "p": {
+        "x": -2.995,
+        "y": 6.5
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 2.0,
+        "height": 2.5,
+        "fuel_percent": 1.0,
+        "force_percent": 1.0
+      },
+      "B": {
+        "primed": false,
+        "heat_on__for_creative_use": false
+      }
+    },
+    {
+      "n": "S-IVB Fuel Tank Series 200",
+      "p": {
+        "x": 0.0,
+        "y": 7.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "height": 9.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Instrument Unit",
+      "p": {
+        "x": 0.0,
+        "y": 15.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 6.5
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "IB S-IVB Aft Interstage",
+      "p": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 9.6,
+        "width_a": 6.1,
+        "width_b": 6.1,
+        "height": 5.5,
+        "force_percent": 0.5,
+        "retro": 0.0,
+        "retrostate": 0.0,
+        "taper": 0.0,
+        "tapertime": 0.0,
+        "fuel_percent": 1.0
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true,
+        "primed": false
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "S-IVB Cone",
+      "p": {
+        "x": 0.0,
+        "y": 17.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity"
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "stageId": 2,
+      "partIndexes": [
+        8,
+        9,
+        12
+      ]
+    },
+    {
+      "stageId": 3,
+      "partIndexes": [
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

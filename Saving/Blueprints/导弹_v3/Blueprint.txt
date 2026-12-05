@@ -1,0 +1,146 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Grid Fin",
+      "p": {
+        "x": 9.0,
+        "y": -15.8
+      },
+      "o": {
+        "x": -1.0,
+        "y": 1.0,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "rotate": 0.0,
+        "time_state": 0.0,
+        "target_state": 0.0
+      }
+    },
+    {
+      "n": "Small Probe",
+      "p": {
+        "x": 9.5,
+        "y": -16.0
+      },
+      "o": {
+        "x": 0.5,
+        "y": 1.0,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 0.5
+      }
+    },
+    {
+      "n": "Grid Fin",
+      "p": {
+        "x": 9.0,
+        "y": -16.2
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "rotate": 0.0,
+        "time_state": 0.0,
+        "target_state": 0.0
+      }
+    },
+    {
+      "n": "Methalox Fuel Tank",
+      "p": {
+        "x": 10.5,
+        "y": -16.0
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.0,
+        "width_a": 1.0,
+        "width_b": 1.0,
+        "height": 1.0,
+        "fuel_percent": 20.0
+      },
+      "T": {
+        "color_tex": "gold",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Color_Black",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Heat Shield",
+      "p": {
+        "x": 10.0,
+        "y": -16.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 180.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width": 2.0,
+        "shield_temp": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Color_Black",
+        "shape_tex": ""
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        0,
+        2
+      ]
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

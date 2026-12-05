@@ -1,0 +1,1 @@
+{"solarSystem":{"name":""},"mode":{"mode":0,"allowQuicksaves":true},"difficulty":{"difficulty":0},"playtime":{"lastPlayedTime_Ticks":639214443428096097,"totalPlayTime_Seconds":40.0},"cheats":{"infiniteFuel":false,"noAtmosphericDrag":false,"unbreakableParts":false,"noGravity":false,"noHeatDamage":false,"noBurnMarks":false,"infiniteBuildArea":false,"partClipping":false}}

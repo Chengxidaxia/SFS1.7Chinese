@@ -1,0 +1,9 @@
+{
+  "includeDefaultPlanets": false,
+  "includeDefaultHeightmaps": true,
+  "includeDefaultTextures": true,
+  "hideStarsInAtmosphere": true,
+  "authorName": "城西大侠",
+  "version": "1.0",
+  "description": "适合不喜欢水的人用(只有地球没水)"
+}

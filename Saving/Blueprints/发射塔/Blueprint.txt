@@ -1,0 +1,715 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Launch Tunnel",
+      "p": {
+        "x": -3.0,
+        "y": -19.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_top": 5.0,
+        "extend": 5.0,
+        "FuelPipe_State": 3.0,
+        "white_deploy": 1.0,
+        "white_target": 0.0,
+        "fuel_percentage": 0.0,
+        "flow_rate": 1.0,
+        "fuel_mass": 0.0,
+        "center_state": 1.0,
+        "center_target": 1.0,
+        "FuelPipe_Target": 3.0
+      },
+      "T": {
+        "texture_pick": "_",
+        "shader_pick": "_"
+      }
+    },
+    {
+      "n": "Launch Tower",
+      "p": {
+        "x": -3.0,
+        "y": -23.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_top": 5.0,
+        "extend": 0.0,
+        "FuelPipe_State": 3.0,
+        "white_deploy": 1.0,
+        "white_target": 1.0,
+        "fuel_percentage": 0.0,
+        "flow_rate": 1.0,
+        "fuel_mass": 0.0,
+        "center_state": 1.0,
+        "center_target": 1.0,
+        "FuelPipe_target": 3.0
+      },
+      "T": {
+        "texture_pick": "_",
+        "shader_pick": "_"
+      }
+    },
+    {
+      "n": "Launch Tunnel",
+      "p": {
+        "x": -3.0,
+        "y": -10.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_top": 5.0,
+        "extend": 5.0,
+        "FuelPipe_State": 3.0,
+        "white_deploy": 1.0,
+        "white_target": 0.0,
+        "fuel_percentage": 0.0,
+        "flow_rate": 1.0,
+        "fuel_mass": 0.0,
+        "center_state": 1.0,
+        "center_target": 1.0,
+        "FuelPipe_Target": 3.0
+      },
+      "T": {
+        "texture_pick": "_",
+        "shader_pick": "_"
+      }
+    },
+    {
+      "n": "Launch Tunnel",
+      "p": {
+        "x": -3.0,
+        "y": -1.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_top": 5.0,
+        "extend": 5.0,
+        "FuelPipe_State": 3.0,
+        "white_deploy": 1.0,
+        "white_target": 0.0,
+        "fuel_percentage": 0.0,
+        "flow_rate": 1.0,
+        "fuel_mass": 0.0,
+        "center_state": 1.0,
+        "center_target": 1.0,
+        "FuelPipe_Target": 3.0
+      },
+      "T": {
+        "texture_pick": "_",
+        "shader_pick": "_"
+      }
+    },
+    {
+      "n": "Umbilical",
+      "p": {
+        "x": 8.5,
+        "y": -1.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 1.0,
+        "force_multiplier": 1.0,
+        "activation_state": 0.0,
+        "fuel_percent": 0.0,
+        "fuel_target": 0.0,
+        "deploy_state": 0.0,
+        "deploy_target": 0.0
+      }
+    },
+    {
+      "n": "Umbilical",
+      "p": {
+        "x": 8.5,
+        "y": -10.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 1.0,
+        "force_multiplier": 1.0,
+        "activation_state": 0.0,
+        "fuel_percent": 0.0,
+        "fuel_target": 0.0,
+        "deploy_state": 0.0,
+        "deploy_target": 0.0
+      }
+    },
+    {
+      "n": "Launch Tunnel",
+      "p": {
+        "x": -3.0,
+        "y": 7.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_top": 5.0,
+        "extend": 5.0,
+        "FuelPipe_State": 3.0,
+        "white_deploy": 1.0,
+        "white_target": 0.0,
+        "fuel_percentage": 0.0,
+        "flow_rate": 1.0,
+        "fuel_mass": 0.0,
+        "center_state": 1.0,
+        "center_target": 1.0,
+        "FuelPipe_Target": 3.0
+      },
+      "T": {
+        "texture_pick": "_",
+        "shader_pick": "_"
+      }
+    },
+    {
+      "n": "Launch Tunnel",
+      "p": {
+        "x": -3.0,
+        "y": 16.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_top": 5.0,
+        "extend": 5.0,
+        "FuelPipe_State": 3.0,
+        "white_deploy": 1.0,
+        "white_target": 0.0,
+        "fuel_percentage": 0.0,
+        "flow_rate": 1.0,
+        "fuel_mass": 0.0,
+        "center_state": 1.0,
+        "center_target": 1.0,
+        "FuelPipe_Target": 3.0
+      },
+      "T": {
+        "texture_pick": "_",
+        "shader_pick": "_"
+      }
+    },
+    {
+      "n": "Launch Tower",
+      "p": {
+        "x": -3.0,
+        "y": 25.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_top": 3.0,
+        "extend": 2.0,
+        "FuelPipe_State": 3.0,
+        "white_deploy": 0.0,
+        "white_target": 0.0,
+        "fuel_percentage": 0.0,
+        "flow_rate": 1.0,
+        "fuel_mass": 0.0,
+        "center_state": 0.0,
+        "center_target": 0.0,
+        "FuelPipe_target": 3.0
+      },
+      "T": {
+        "texture_pick": "_",
+        "shader_pick": "_"
+      }
+    },
+    {
+      "n": "Parachute",
+      "p": {
+        "x": -2.0,
+        "y": 32.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "deploy_state": 0.0,
+        "animation_state": 0.0,
+        "temperature": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Color_Orange",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": -2.0,
+        "y": 32.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width_a": 0.800000011920929,
+        "width_b": 0.800000011920929,
+        "height": 3.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Parachute",
+      "p": {
+        "x": -2.0,
+        "y": 35.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "deploy_state": 0.0,
+        "animation_state": 0.0,
+        "temperature": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Capsule",
+      "p": {
+        "x": -1.0,
+        "y": 32.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "temperature": "-Infinity"
+      }
+    },
+    {
+      "n": "Landing Leg",
+      "p": {
+        "x": -1.25,
+        "y": 34.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -1.0,
+        "z": 90.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "state": 1.0,
+        "state_target": 1.0
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": -3.0,
+        "y": 31.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 6.0,
+        "width_a": 6.0,
+        "width_b": 6.0,
+        "height": 1.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "Color_Orange",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Strut",
+      "p": {
+        "x": -5.299999,
+        "y": 32.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.2,
+        "z": 85.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "size": 2.0
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Fairing",
+      "p": {
+        "x": -5.0,
+        "y": 34.0
+      },
+      "o": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 45.0000038
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 1.7000000476837158,
+        "width_a": 1.7000000476837158,
+        "width_b": 1.7000000476837158,
+        "height": 1.0,
+        "force_percent": 0.5
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true,
+        "adapt_to_tank": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "Color_Gray",
+        "shape_tex": "Flat Smooth 4"
+      }
+    },
+    {
+      "n": "Strut",
+      "p": {
+        "x": -3.0,
+        "y": 34.3
+      },
+      "o": {
+        "x": -1.0,
+        "y": 0.2,
+        "z": 5.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "size": 2.0
+      },
+      "B": {
+        "disable_vanilla_shading": false
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Cone Round",
+      "p": {
+        "x": -4.299999,
+        "y": 33.3
+      },
+      "o": {
+        "x": 4.0,
+        "y": -0.5,
+        "z": 45.0000038
+      },
+      "t": "-Infinity",
+      "N": {
+        "size": 1.0
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Fairing",
+      "p": {
+        "x": -4.200001,
+        "y": 33.2
+      },
+      "o": {
+        "x": 0.1,
+        "y": 0.6,
+        "z": 45.0000038
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 0.699999988079071,
+        "width_a": 0.699999988079071,
+        "width_b": 0.699999988079071,
+        "height": 1.0,
+        "force_percent": 0.5
+      },
+      "B": {
+        "occupied_a": false,
+        "detach_edge": true,
+        "adapt_to_tank": true
+      },
+      "T": {
+        "fragment": "",
+        "color_tex": "_",
+        "shape_tex": "Flat Smooth 4"
+      }
+    },
+    {
+      "n": "Parachute",
+      "p": {
+        "x": -4.0,
+        "y": 32.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 2.00358245E-05
+      },
+      "t": "-Infinity",
+      "N": {
+        "deploy_state": 0.0,
+        "animation_state": 0.0,
+        "temperature": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": -4.0,
+        "y": 32.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 0.5,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 2.0,
+        "width_a": 0.800000011920929,
+        "width_b": 0.800000011920929,
+        "height": 1.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Parachute",
+      "p": {
+        "x": -4.0,
+        "y": 32.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": -1.0,
+        "z": 2.00358245E-05
+      },
+      "t": "-Infinity",
+      "N": {
+        "deploy_state": 0.0,
+        "animation_state": 0.0,
+        "temperature": "-Infinity"
+      },
+      "B": {
+        "disable_vanilla_shading": true
+      },
+      "T": {
+        "color_tex": "Color_Orange",
+        "shape_tex": ""
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": -11.5,
+        "y": -23.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 6.0,
+        "width_a": 6.0,
+        "width_b": 6.0,
+        "height": 8.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": -11.5,
+        "y": -7.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 6.0,
+        "width_a": 6.0,
+        "width_b": 6.0,
+        "height": 8.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": -11.5,
+        "y": -15.5
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 6.0,
+        "width_a": 6.0,
+        "width_b": 6.0,
+        "height": 8.0,
+        "fuel_percent": 1.0
+      },
+      "T": {
+        "color_tex": "_",
+        "shape_tex": "_"
+      }
+    },
+    {
+      "n": "Umbilical",
+      "p": {
+        "x": 8.5,
+        "y": 17.0
+      },
+      "o": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 270.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width": 1.0,
+        "force_multiplier": 1.0,
+        "activation_state": 0.0,
+        "fuel_percent": 0.0,
+        "fuel_target": 0.0,
+        "deploy_state": 0.0,
+        "deploy_target": 0.0
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": [
+        5,
+        4,
+        26
+      ]
+    },
+    {
+      "stageId": 2,
+      "partIndexes": []
+    },
+    {
+      "stageId": 3,
+      "partIndexes": []
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

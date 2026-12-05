@@ -1,0 +1,8 @@
+{
+  "_minimized": false,
+  "_showTransfer": true,
+  "_transferType": 0,
+  "_nbMaxTurns": 12,
+  "_preferredNode": 0,
+  "_showTips": true
+}

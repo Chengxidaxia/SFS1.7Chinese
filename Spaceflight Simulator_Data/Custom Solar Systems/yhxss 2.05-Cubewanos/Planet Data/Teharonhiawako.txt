@@ -1,0 +1,132 @@
+{
+  "version": "1.5",
+  "BASE_DATA": {
+    "radius": 4450,
+    "radiusDifficultyScale": {},
+    "gravity": 0.028,
+    "gravityDifficultyScale": {},
+    "timewarpHeight": 1000.0,
+    "velocityArrowsHeight": "NaN",
+    "mapColor": {
+      "r": 0.234,
+      "g": 0.222,
+      "b": 0.210,
+      "a": 1.0
+    },
+    "significant": false,
+    "rotateCamera": true
+  },
+  "TERRAIN_DATA": {
+    "TERRAIN_TEXTURE_DATA": {
+      "planetTexture": "Teharonhiawako",
+      "planetTextureCutout": 0.99,
+      "surfaceTexture_A": "Hard_Rocks",
+      "surfaceTextureSize_A": {
+        "x": 35.0,
+        "y": 15.0
+      },
+      "surfaceTexture_B": "Hard_Rocks",
+      "surfaceTextureSize_B": {
+        "x": 80.0,
+        "y": 45.0
+      },
+      "terrainTexture_C": "Limestone",
+      "terrainTextureSize_C": {
+        "x": -150.0,
+        "y": -40.0
+      },
+      "surfaceLayerSize": 120.0,
+      "minFade": 0.0,
+      "maxFade": 0.8,
+      "shadowIntensity": 3.5,
+      "shadowHeight": 5.0
+    },
+    "terrainFormulaDifficulties": {
+      "normal": [
+        "OUTPUT = AddHeightMap( Teharonhiawako.txt, 27960.17461694915, 1100)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 27960.17461694915, 1100)",
+        "OUTPUT = AddHeightMap( Perlin, 5591.917233898319, 30)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 13979.79308474579, 70)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 3994.226595641656, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1553.310342749533, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1397.979308474579, 8)"
+      ],
+      "hard": [
+        "OUTPUT = AddHeightMap( Teharonhiawako.txt, 55919.17233898319, 2200)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 55919.17233898319, 2200)",
+        "OUTPUT = AddHeightMap( Perlin, 5591.917233898319, 30)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 13979.79308474579, 70)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 3994.226595641656, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1553.310342749533, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1397.979308474579, 8)"
+      ],
+      "realistic": [
+        "OUTPUT = AddHeightMap( Teharonhiawako.txt, 559191.7233898319, 22000)",
+        "OUTPUT = AddHeightMap( Nothing.txt, 559191.7233898319, 22000)",
+        "OUTPUT = AddHeightMap( Perlin, 5591.917233898319, 30)",
+        "OUTPUT = AddHeightMap( Mountain3.png, 139797.9308474579, 700)",
+        "OUTPUT = AddHeightMap( Mountain2.png, 13979.79308474579, 70)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 39942.26595641656, 200)",
+        "OUTPUT = AddHeightMap( Manycraters1.png, 3994.226595641656, 20)",
+        "OUTPUT = AddHeightMap( Craters, 1553.310342749533, 9)",
+        "OUTPUT = AddHeightMap( Perlin2.png, 1397.979308474579, 8)"
+      ]
+    },
+    "textureFormula": [],
+    "verticeSize": 1.0,
+    "collider": true,
+    "flatZones": [],
+    "rocks": {
+      "rockType": "Rock Square",
+      "rockDensity": 0.3,
+      "minSize": 0.2,
+      "maxSize": 0.9,
+      "powerCurve": 4.0,
+      "maxAngle": 45.0
+    }
+  },
+  "POST_PROCESSING": {
+    "keys": [
+      {
+        "height": 1000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.05,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      },
+      {
+        "height": 10000.0,
+        "shadowIntensity": 1.75,
+        "starIntensity": 0.3,
+        "hueShift": 0.0,
+        "saturation": 0.95,
+        "contrast": 1.2,
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0
+      }
+    ]
+  },
+  "ORBIT_DATA": {
+    "parent": "Teharonhiawako-Sawiskera",
+    "semiMajorAxis": 381450.0,
+    "smaDifficultyScale": {},
+    "eccentricity": 0.2494,
+    "argumentOfPeriapsis": 200.1,
+    "direction": -1,
+    "multiplierSOI": 0.1,
+    "soiDifficultyScale": {}
+  },
+  "ACHIEVEMENT_DATA": {
+    "Landed": true,
+    "Takeoff": true,
+    "Atmosphere": true,
+    "Orbit": true,
+    "Crash": true
+  },
+  "LANDMARKS": []
+}

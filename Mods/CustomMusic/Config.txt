@@ -1,0 +1,11 @@
+{
+  "homeMenu": {
+    "Value": true
+  },
+  "buildScene": {
+    "Value": true
+  },
+  "worldScene": {
+    "Value": true
+  }
+}
